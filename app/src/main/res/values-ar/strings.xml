@@ -1,0 +1,497 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!DOCTYPE resources [<!ENTITY TERMUX_PACKAGE_NAME "com.termux"><!ENTITY TERMUX_APP_NAME "XoDos"><!ENTITY TERMUX_API_APP_NAME "Termux:API"><!ENTITY TERMUX_BOOT_APP_NAME "Termux:Boot"><!ENTITY TERMUX_FLOAT_APP_NAME "Termux:Float"><!ENTITY TERMUX_STYLING_APP_NAME "Termux:Styling"><!ENTITY TERMUX_TASKER_APP_NAME "Termux:Tasker"><!ENTITY TERMUX_WIDGET_APP_NAME "Termux:Widget">]>
+<resources>
+    <string name="application_name">XoDos</string>
+    <string name="shared_user_label">user</string>
+    <!-- Termux RUN_COMMAND permission -->
+    <string name="permission_run_command_label">تشغيل الأوامر في بيئة &TERMUX_APP_NAME;</string>
+    <string name="permission_run_command_description">تنفيذ أوامر عشوائية داخل بيئة &TERMUX_APP_NAME; والوصول إلى الملفات</string>
+
+
+    <!-- Termux Bootstrap Packages Installation -->
+    <string name="bootstrap_installer_body">جارٍ تثبيت حزم Bootstrap…</string>
+    <string name="bootstrap_error_title">تعذر تثبيت Bootstrap</string>
+    <string name="bootstrap_error_body">تعذر على &TERMUX_APP_NAME; تثبيت حزم Bootstrap.</string>
+    <string name="bootstrap_error_abort">إلغاء</string>
+    <string name="bootstrap_error_try_again">حاول مرة أخرى</string>
+    <string name="bootstrap_error_not_primary_user_message">يمكن تشغيل &TERMUX_APP_NAME;&TERMUX_APP_NAME;" فقط كمستخدم رئيسي. تم تجميع ثنائيات Bootstrap مع مسار $PREFIX ثابت ولا يمكن تثبيتها تحت أي مسار آخر غير:%1$s."</string>
+    <string name="bootstrap_error_installed_on_portable_sd">لا يمكن تثبيت &TERMUX_APP_NAME;&TERMUX_APP_NAME;" على بطاقة SD المحمولة/الخارجية/القابلة للإزالة على جهازك. تم تجميع ثنائيات Bootstrap مع مسار $PREFIX ثابت ولا يمكن تثبيتها تحت أي مسار آخر غير:%1$s."</string>
+
+
+    <!-- Terminal Sidebar and Shortcuts -->
+    <string name="action_new_session">جلسة جديدة</string>
+    <string name="action_new_session_failsafe">وضع الأمان</string>
+    <string name="title_max_terminals_reached">تم الوصول إلى الحد الأقصى من المحطات</string>
+    <string name="msg_max_terminals_reached">أغلق المحطات الحالية قبل إنشاء محطات جديدة.</string>
+
+    <string name="title_rename_session">تعيين اسم الجلسة</string>
+    <string name="action_rename_session_confirm">تعيين</string>
+    <string name="title_create_named_session">جلسة جديدة مسمىة</string>
+    <string name="action_create_named_session_confirm">إنشاء</string>
+
+    <string name="action_toggle_soft_keyboard">لوحة المفاتيح</string>
+    <string name="action_toggle_tool_box">صندوق الأدوات</string>
+
+    <string name="msg_enabling_terminal_toolbar">تمكين شريط أدوات المحطة</string>
+    <string name="msg_disabling_terminal_toolbar">تعطيل شريط أدوات المحطة</string>
+
+
+    <!-- Terminal Popup -->
+    <string name="action_select_url">اختر الرابط</string>
+    <string name="title_select_url_dialog">انقر على الرابط للنسخ أو اضغط مطولاً لفتحه</string>
+    <string name="title_select_url_none_found">لم يتم العثور على أي رابط في المحطة.</string>
+    <string name="msg_select_url_copied_to_clipboard">تم نسخ الرابط إلى الحافظة</string>
+
+    <string name="action_share_transcript">مشاركة النص</string>
+    <string name="title_share_transcript">نص المحطة</string>
+    <string name="title_share_transcript_with">إرسال النص إلى:</string>
+
+    <string name="action_share_selected_text">مشاركة النص المحدد</string>
+    <string name="title_share_selected_text">نص المحطة</string>
+    <string name="title_share_selected_text_with">إرسال النص المحدد إلى:</string>
+
+    <string name="action_autofill_password">ملء كلمة المرور تلقائياً</string>
+
+    <string name="action_reset_terminal">إعادة الضبط</string>
+    <string name="msg_terminal_reset">تم إعادة ضبط المحطة</string>
+
+    <string name="action_kill_process">إنهاء العملية (%d)</string>
+    <string name="title_confirm_kill_process">هل تريد حقاً إنهاء هذه الجلسة؟</string>
+
+    <string name="action_style_terminal">النمط</string>
+    <string name="action_toggle_keep_screen_on">إبقاء الشاشة مضاءة</string>
+    <string name="action_open_help">مساعدة</string>
+    <string name="action_open_settings">الإعدادات</string>
+    <string name="action_recover_storage">استعادة</string>
+    <string name="action_backup_storage">نسخ احتياطي</string>
+
+    <string name="action_report_issue">الإبلاغ عن مشكلة</string>
+    <string name="msg_generating_report">جارٍ إنشاء التقرير</string>
+    <string name="msg_add_termux_debug_info">هل تريد إضافة معلومات تصحيح Termux إلى التقرير؟</string>
+
+    <string name="error_styling_not_installed">تطبيق الإضافة &TERMUX_STYLING_APP_NAME; غير مثبت.</string>
+    <string name="action_styling_install">تثبيت</string>
+
+
+    <!-- Termux Notifications -->
+    <string name="notification_action_exit">خروج</string>
+    <string name="notification_action_wake_lock">الحصول على Wake Lock</string>
+    <string name="notification_action_wake_unlock">إطلاق Wake Lock</string>
+
+
+    <!-- TermuxService -->
+    <string name="error_display_over_other_apps_permission_not_granted_to_start_terminal">يتطلب &TERMUX_APP_NAME;
+        إذن \"عرض فوق التطبيقات الأخرى\" لبدء جلسات المحطة من الخلفية على Android >= 10.
+        قم بمنحه من الإعدادات -> التطبيقات -> &TERMUX_APP_NAME; -> متقدم</string>
+    <string name="error_termux_service_invalid_execution_command_runner">مشغل أمر تنفيذ غير صالح لـ TermuxService: `%1$s`</string>
+    <string name="error_termux_service_unsupported_execution_command_runner">مشغل أمر تنفيذ غير مدعوم لـ TermuxService: `%1$s`</string>
+    <string name="error_termux_service_unsupported_execution_command_shell_create_mode">وضع إنشاء shell غير مدعوم لـ TermuxService: `%1$s`</string>
+    <string name="error_termux_service_execution_command_shell_name_unset">لم يتم تعيين اسم shell ولكن تم تمرير وضع إنشاء shell `%1$s`</string>
+
+
+    <!-- Termux RunCommandService -->
+    <string name="error_run_command_service_invalid_intent_action">إجراء نية غير صالح لـ RunCommandService: `%1$s`</string>
+    <string name="error_run_command_service_invalid_execution_command_runner">مشغل أمر تنفيذ غير صالح لـ RunCommandService: `%1$s`</string>
+    <string name="error_run_command_service_mandatory_extra_missing">بيانات إضافية إلزامية مفقودة لـ RunCommandService: \"%1$s\"</string>
+    <string name="error_run_command_service_api_help">قم بزيارة %1$s لمزيد من المعلومات حول استخدام نية RUN_COMMAND.</string>
+
+
+    <!-- Termux File Receiver -->
+    <string name="title_file_received">حفظ الملف في ~/downloads/</string>
+    <string name="action_file_received_edit">تحرير</string>
+    <string name="action_file_received_open_directory">فتح الدليل</string>
+
+
+    <!-- Miscellaneous -->
+    <string name="error_termux_service_start_failed_general">فشل بدء TermuxService. تحقق من logcat لمعرفة رسالة الاستثناء.</string>
+    <string name="error_termux_service_start_failed_bg">فشل بدء TermuxService أثناء وجود التطبيق في الخلفية بسبب قيود الخلفية في Android.</string>
+
+
+    <!-- Termux Settings -->
+    <string name="title_activity_termux_settings">إعدادات &TERMUX_APP_NAME;</string>
+
+    <!-- Termux App Preferences -->
+    <string name="termux_preferences_title">تفضيلات &TERMUX_APP_NAME;</string>
+    <string name="termux_preferences_summary">تفضيلات تطبيق &TERMUX_APP_NAME;</string>
+
+    <!-- Debugging Preferences -->
+    <string name="termux_debugging_preferences_title">التصحيح</string>
+    <string name="termux_debugging_preferences_summary">تفضيلات التصحيح</string>
+
+    <!-- Logging Category -->
+    <string name="termux_logging_header">التسجيل</string>
+
+    <!-- Log Level -->
+    <string name="termux_log_level_title">مستوى التسجيل</string>
+
+    <!-- Terminal View Key Logging -->
+    <string name="termux_terminal_view_key_logging_enabled_title">تسجيل مفاتيح عرض المحطة</string>
+    <string name="termux_terminal_view_key_logging_enabled_off">لن تحتوي السجلات على إدخالات لمفاتيح عرض المحطة. (افتراضي)</string>
+    <string name="termux_terminal_view_key_logging_enabled_on">ستحتوي سجلات logcat على إدخالات لمفاتيح عرض المحطة.
+                    هذه السجلات مفصلة جداً ويجب تعطيلها في الظروف العادية أو قد تسبب مشاكل في الأداء.</string>
+
+    <!-- Plugin Error Notifications -->
+    <string name="termux_plugin_error_notifications_enabled_title">إشعارات أخطاء الإضافات</string>
+    <string name="termux_plugin_error_notifications_enabled_off">تعطيل الومضات والإشعارات لأخطاء الإضافات.</string>
+    <string name="termux_plugin_error_notifications_enabled_on">عرض الومضات والإشعارات لأخطاء الإضافات. (افتراضي)</string>
+
+    <!-- Crash Report Notifications -->
+    <string name="termux_crash_report_notifications_enabled_title">إشعارات تقارير الأعطال</string>
+    <string name="termux_crash_report_notifications_enabled_off">تعطيل الإشعارات لتقارير الأعطال.</string>
+    <string name="termux_crash_report_notifications_enabled_on">عرض الإشعارات لتقارير الأعطال. (افتراضي)</string>
+
+
+    <!-- Terminal IO Preferences -->
+    <string name="termux_terminal_io_preferences_title">إدخال/إخراج المحطة</string>
+    <string name="termux_terminal_io_preferences_summary">تفضيلات إدخال/إخراج المحطة</string>
+
+    <!-- Keyboard Category -->
+    <string name="termux_keyboard_header">لوحة المفاتيح</string>
+
+    <!-- Soft Keyboard -->
+    <string name="termux_soft_keyboard_enabled_title">تمكين لوحة المفاتيح اللينة</string>
+    <string name="termux_soft_keyboard_enabled_off">سيتم تعطيل لوحة المفاتيح اللينة.</string>
+    <string name="termux_soft_keyboard_enabled_on">سيتم تمكين لوحة المفاتيح اللينة. (افتراضي)</string>
+
+    <!-- Soft Keyboard Only If No Hardware-->
+    <string name="termux_soft_keyboard_enabled_only_if_no_hardware_title">لوحة المفاتيح اللينة فقط إذا لم يكن هناك هاردوير</string>
+    <string name="termux_soft_keyboard_enabled_only_if_no_hardware_off">سيتم تمكين لوحة المفاتيح اللينة حتى إذا تم توصيل لوحة مفاتيح هاردوير. (افتراضي)</string>
+    <string name="termux_soft_keyboard_enabled_only_if_no_hardware_on">سيتم تمكين لوحة المفاتيح اللينة فقط إذا لم يتم توصيل لوحة مفاتيح هاردوير.</string>
+
+
+    <!-- Terminal View Preferences -->
+    <string name="termux_terminal_view_preferences_title">عرض المحطة</string>
+    <string name="termux_terminal_view_preferences_summary">تفضيلات عرض المحطة</string>
+
+    <!-- View Category -->
+    <string name="termux_terminal_view_view_header">العرض</string>
+
+    <!-- Terminal View Margin Adjustment -->
+    <string name="termux_terminal_view_terminal_margin_adjustment_title">ضبط هوامش المحطة</string>
+    <string name="termux_terminal_view_terminal_margin_adjustment_off">سيتم تعطيل ضبط هوامش المحطة.</string>
+    <string name="termux_terminal_view_terminal_margin_adjustment_on">سيتم تمكين ضبط هوامش المحطة.
+                    يجب تمكينه لمحاولة إصلاح المشكلة التي تغطي فيها لوحة المفاتيح اللينة جزءاً من المفاتيح الإضافية/عرض المحطة.
+                    إذا تسبب في وميض الشاشة على أجهزتك، قم بتعطيله. (افتراضي)</string>
+
+
+    <!-- Termux:API App Preferences -->
+    <string name="termux_api_preferences_title">تفضيلات &TERMUX_API_APP_NAME;</string>
+    <string name="termux_api_preferences_summary">تفضيلات تطبيق &TERMUX_API_APP_NAME;</string>
+
+
+    <!-- Termux:Float App Preferences -->
+    <string name="termux_float_preferences_title">تفضيلات &TERMUX_FLOAT_APP_NAME;</string>
+    <string name="termux_float_preferences_summary">تفضيلات تطبيق &TERMUX_FLOAT_APP_NAME;</string>
+
+
+    <!-- Termux:Tasker App Preferences -->
+    <string name="termux_tasker_preferences_title">تفضيلات &TERMUX_TASKER_APP_NAME;</string>
+    <string name="termux_tasker_preferences_summary">تفضيلات تطبيق &TERMUX_TASKER_APP_NAME;</string>
+
+
+    <!-- Termux:Widget App Preferences -->
+    <string name="termux_widget_preferences_title">تفضيلات &TERMUX_WIDGET_APP_NAME;</string>
+    <string name="termux_widget_preferences_summary">ملخص تفضيلات &TERMUX_WIDGET_APP_NAME;</string>
+
+
+    <!-- About Preference -->
+    <string name="about_preference_title">حول</string>
+
+    <!-- Donate Preference -->
+    <string name="donate_preference_title">تبرع</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">مرحباً، جزء فارغ</string>
+    <string name="file_cpy_success">تم نسخ الملف بنجاح</string>
+    <string name="file_cpy_override">تم استبدال الملف</string>
+    <string name="file_cpy_fail">تعذر كتابة الملف إلى المسار المحدد</string>
+    <string name="exit_toast_text">اضغط مرة أخرى للخروج من التطبيق</string>
+    <string name="no_such_file">الملف غير موجود</string>
+    <string name="not_executable">غير قابل للتنفيذ</string>
+    <string name="select_command_first">اختر ملف بدء التشغيل أولاً</string>
+    <string name="apply_display_over_other_app_permission">قم بتطبيق إذن \"عرض فوق التطبيقات الأخرى\" أولاً</string>
+    <string name="open_terminal">فتح المحطة</string>
+    <string name="terminate_current_process">إنهاء العملية الحالية</string>
+    <string name="unlock_layout">فتح قفل الشاشة</string>
+    <string name="raise_termux_app">رفع تطبيق Termux</string>
+    <string name="add_menu_item">إضافة عنصر إلى قائمة الكرة العائمة</string>
+    <string name="hide_terminal">إخفاء المحطة</string>
+    <string name="set_dinput">dinput</string>
+    <string name="set_xinput">xinput</string>
+    <string name="select_gamepad_input_mode">اختر نوع التحكم لوحدة الألعاب</string>
+    <string name="ready_set_mobox_env">تثبيت نظام XoDos، سيستغرق ذلك بعض الوقت، يرجى الانتظار بعد اختيار نوع التحكم حتى يغلق التطبيق تلقائياً. إذا بقي مفتوحاً لأكثر من 5 دقائق، قم بإغلاقه يدوياً ثم اقرأ الخطأ في الطرفية أو من سجل الأخطاء في مجلد التنزيلات. سيطلب التثبيت الإذن، يرجى السماح له والانتظار وتناول فنجان قهوة,,.by XOD M.aleiwi</string>
+    <string name="yes">نعم</string>
+    <string name="cancel">إلغاء</string>
+    <string name="executable_file">ملف قابل للتنفيذ</string>
+    <string name="remove_shortcut">هل تريد إزالة هذا الاختصار؟</string>
+    <string name="remove">حذف</string>
+    <string name="invalid_config">تهيئة غير صالحة</string>
+    
+    <string name="storage_permission_title">التطبيق يحتاج اذونات الذاكرة</string>
+<string name="storage_permission_message">يرجى السماح باذونات الذاكرة.</string>
+<string name="error_permission_denied">تم رفض الاذن</string>
+<string name="error_storage_permission_required">يرجى السماح باذونات الذاكرة للتثبيت.</string>
+<!-- Add these entries -->
+<string name="action_grant">سماح</string>
+<string name="action_exit">خروج</string>
+<string name="action_retry">اعادة</string>
+<string name="action_toggle_tool_box2">أبدأ</string>
+<string name="toolbox_ai">ذكاء اصطناعي</string>
+<string name="toolbox_xodos">Xodos</string>
+<string name="toolbox_proot">Proot</string>
+<string name="toolbox_kali">Kali</string>
+<string name="toolbox_switch">تبديل المستخدم</string>
+<string name="toolbox_settings">الإعدادات</string>
+<string name="toolbox_wine_glibc">Wine-Glibc</string>
+<string name="toolbox_wine_bionic">Wine-Bionic</string>
+<string name="toolbox_xbox">اكسبوكس</string>
+<string name="toolbox_backup">نسخة احتياطية</string>
+<string name="toolbox_restore">تثبيت/استعادة </string>
+
+<string name="choose_wine_env">اختر بيئة واين </string>
+<string name="wine_glibc">واين جلِبك </string>
+<string name="wine_bionic">واين بايونيك</string>
+<string name="wine_glibc_missing">الرجاء تثبيت واين جلِبك أولاً! ⚠️</string>
+<string name="wine_bionic_missing">الرجاء تثبيت واين بايونيك أولاً! ⚠️</string>
+<string name="toolbox_update">تحديث</string>
+
+<string name="toolbox_wizard">إعدادات سريعة</string>
+<string-array name="tutorial_steps">
+    <item>XoDos🖥️: سطح مكتب Linux سريع يعمل على Android</item>
+    <item>Proot🐧: تشغيل توزيعات Linux كاملة بحقوق root</item>
+    <item>Kali🐉Linux: نظام كالي لينيكس معا أكثر من 100 أداة للمهندسين والطلاب</item>
+    <item>Wine🍷Glibc: محاكي Windows لمعظم أجهزة Android (إن لم يكن Snapdragon استخدم VirGl)</item>
+    <item>Wine🍷Bionic: محاكي Windows مع دعم السواقات الأصلية (إن لم يكن Snapdragon استخدم wrapper)</item>
+  <item>حذف 🗑️ المثبت واين🍷: هنا يمكنك إزالة/حذف حاوية Wine أو البادئة المثبتة لإصلاح مشاكل نظام Windows وتثبيت Wine جديد</item>
+    <item>مدير الملفات📁: تصفح وإدارة الملفات واستخراجها وتثبيتها واستعادتها والمزيد</item>
+<item>Termux:widgets📃: إنشاء اختصارات مباشرة إلى الصفحة الرئيسية لأندرويد لتشغيل البرامج النصية/التطبيقات بسهولة وسرعة أكبر</item>
+
+
+            <item>Termux:widgets: make shortcuts directly to android launcher to make running scripts easier</item>
+    <item>الإعدادات⚙️: تكوين Wine/DXVK/Box والسواقات</item>
+    <item>دردشة AI🤖: ذكاء اصطناعي محلي خاص يدعم DeepSeek وLlama وأكثر</item>
+    <item>استعادة♻️: تثبيت تحديثات XoDos وأنظمة أخرى مثل Kali/Proot</item>
+    <item>نسخ احتياطي📥: نسخة كاملة للنظام للاستعادة/النقل</item>
+    <item>إعدادات سريعة🪄: تسهّل إعداد Wine/Windows للمبتدئين</item>
+    <item>الاختصارات🎮: يساعد في تكوين تطبيقات وألعاب Wine/Windows وفتحها مباشرة</item>
+    <item>تبديل👥: التبديل بين حاويات المستخدمين المختلفة</item>
+    <item>إضافة زر➕: إنشاء اختصارات للسكريبتات/التطبيقات/python</item>
+    <item>تحديث⏫: تثبيت التحديثات دون فقدان البيانات أو إعادة تثبيت النظام. يساعد على إصلاح الأخطاء</item>
+    <item>حذف❌Wine🍷: إزالة Wine/Windows نهائياً من التطبيق⚠️لتحرير مساحة</item>
+  </string-array>
+
+  <string name="next">التالي</string>
+  <string name="finish_tutorial">إنهاء</string>
+  <string name="modern_android_title">⚠️تم اكتشاف أندرويد حديث</string>
+  <string name="cpu_title">نوع المعالج</string>
+  <string name="wine_title">نوع Wine🍷</string>
+  <string name="dxvk_title">اختر غلاف DirectX</string>
+  <string name="driver_title">اختر برنامج التشغيل</string>
+  <string name="cores_title">تخصيص نوى المعالج</string>
+  <string name="wizard_complete_title">اكتمل😁👌الإعداد✅</string>
+  <string name="error_title">خطأ</string>
+  <string name="modern_android_message">⚠️نظامك أندرويد 11 أو أعلى.\n\nلمنع إغلاق التطبيق، عطِّل🛑Phantom Process Killer:\n\n%s</string>
+  <string name="cpu_message">ما هو نوع معالجك؟</string>
+  <string name="wine_message">اختر إصدار Wine🍷:</string>
+  <string name="error_no_dxvk">لا توجد❌ملفات DXVK في %s</string>
+  <string name="error_no_driver">لا توجد❌ملفات برنامج تشغيل في %s</string>
+  <string name="wizard_complete_message">♻️تم حفظ xodwine.cfg في:\n%s\n\nتشغيل Windows الآن✅.</string>
+  <string name="error_save_config">⚠️فشل حفظ الإعدادات:\n%s</string>
+  <string name="ok">موافق</string>
+  <string name="snapdragon">Snapdragon</string>
+  <string name="other">أخرى</string>
+  <string name="glibc">🍷glibc</string>
+  <string name="bionic">🍷bionic</string>
+  
+  <string-array name="core_options">
+    <item>1 نواة</item>
+    <item>2 نواتين</item>
+    <item>3 نوى</item>
+    <item>4 نوى</item>
+    <item>5 نوى</item>
+    <item>6 نوى</item>
+    <item>7 نوى</item>
+    <item>8 نوى</item>
+  </string-array>
+
+  <string name="clean_wine_title">اختر Wine للحذف</string>
+  <string name="clean_wine_warning">تحذير ⚠️ سيحذف❌Wine وملفاته نهائياً من التطبيق.⚠️سيحرر مساحة. متابعة؟</string>
+  <string name="delete_glibc">🗑️حذف Glibc❌</string>
+  <string name="delete_bionic">🗑️حذف Bionic❌</string>
+  <string name="cleanup_completed">اكتمل التنظيف✅</string>
+  <string name="update_confirmation_title">تحديث/تثبيت النظام</string>
+  <string name="update_confirmation_message">سيتم تحديث النظام. إذا لم يكن XoDos مثبتاً، سيتم تثبيته. متابعة؟</string>
+  <string name="button_proceed">متابعة</string>
+  <string name="install_xodos_title">جاري تثبيت/تحديث XoDos</string>
+  <string name="install_preparing">جارٍ التحضير…</string>
+  <string name="install_progress_message">جارٍ التثبيت… %d%%</string>
+  <string name="install_complete">✅ اكتمل التثبيت!</string>
+  <string name="install_error">خطأ في التثبيت</string>
+  <string name="install_failed">فشل تثبيت XoDos: %s</string>
+  <string name="launch_xodos_command">/data/data/com.termux/files/usr/bin/xodos\n</string>
+  <string name="cleanup_error">خطأ: %s</string>
+  <string name="install_copying">جارٍ نسخ الملفات…</string>
+  <string name="install_extracting">جارٍ تحديث النظام…</string>
+  <string name="install_finalizing">جارٍ الإنهاء…</string>
+  <string name="stop_desktop_title">هل تريد الخروج وإيقاف 🛑 Wine وسطح المكتب؟</string>
+  
+  
+  <string name="toolbox_shortcuts">الاختصارات 🎮</string>
+<string name="desktop_shortcuts">اختصارات سطح المكتب</string>
+<string name="close">إغلاق</string>
+<string name="refresh">تحديث</string>
+<string name="no_shortcuts_found">لم يتم العثور على اختصارات</string>
+<string name="launch">فتح▶️</string>
+<string name="launch_app_title">تشغيل %1$s</string>
+<string name="launch_confirmation_message">تشغيل باستخدام %1$s؟\n\nيمكنك تغيير نوع Wine في إعدادات XoDos.</string>
+<string name="launching_app">جاري تشغيل %1$s</string>
+<string name="launch_success">تم تشغيل %1$s</string>
+<string name="launch_failed">فشل تشغيل %1$s</string>
+<string name="launch_error">خطأ في التشغيل</string>
+<string name="launch_error_detailed">فشل تشغيل %1$s\n\nالاستثناء: %2$s\n\nالرسالة: %3$s</string>
+<string name="view_logs">عرض السجلات</string>
+<string name="check_logcat">تحقق من logcat للسجلات التفصيلية</string>
+<string name="delete_shortcut">حذف الاختصار</string>
+<string name="delete_confirmation">هل أنت متأكد من حذف %1$s؟</string>
+<string name="deleted">تم الحذف</string>
+<string name="delete_failed">فشل الحذف</string>
+<string name="wine_type_glibc">Glibc Wine</string>
+<string name="wine_type_bionic">Bionic Wine</string>
+<string name="error_reading_file">خطأ في قراءة %1$s</string>
+<string name="failed_to_open_exe">⁉️ فشل فتح %1$s.exe\nحاول فتحه داخل وضع سطح المكتب</string>
+<string name="settings">الإعدادات⚙️</string>
+<string name="app_settings_title">الإعدادات لـ %s</string>
+<string name="save">حفظ💾</string>
+<string name="settings_saved">تم حفظ الإعدادات</string>
+<string name="reset_settings">إعادة تعيين الإعدادات</string>
+<string name="applying_settings">جاري تطبيق الإعدادات...</string>
+<string name="xodos_wizard_title">إعدادات XoDos Wine</string>
+<string name="phantom_killer_warning_title">تعطيل 🚫 قاتل العمليات الخفي</string>
+<string name="phantom_killer_warning_message">⚠️ قد يقوم أندرويد 11+ بقتل العمليات الخلفية.\n\nاتبع الدليل أدناه لتعطيل قاتل العمليات الخفي باستخدام أحد الروابط.</string>
+<string name="github_button">GitHub</string>
+<string name="telegram_button">Telegram</string>
+<string name="youtube_button">YouTube🖥️</string>
+<string name="browser_open_failed">فشل فتح المتصفح: %s</string>
+<string name="restart_required_title">إعادة التشغيل مطلوبة</string>
+<string name="restart_required_message">⚠️ تغيير السائقين يتطلب إعادة تشغيل الخادم وWine. متابعة؟</string>
+<string name="ok_button">موافق</string>
+<string name="cancel_button">إلغاء</string>
+<string name="wine_processes_stopped">توقفت عمليات Wine</string>
+<string name="error_saving_config">خطأ في حفظ الإعدادات: %s</string>
+<string name="error_reading_wine_config">خطأ في قراءة إعدادات wine: %s</string>
+<string name="file_manager_title">📂 مدير الملفات</string>
+<string name="back">⬅ رجوع</string>
+<string name="forward">➡ أمام</string>
+<string name="home">🏠 الرئيسية</string>
+<string name="paste">📋 لصق</string>
+<string name="help">❓ مساعدة</string>
+<string name="copied">تم النسخ</string>
+<string name="no_file_to_paste">لا يوجد ملف للصق</string>
+<string name="source_file_no_longer_exists">الملف المصدر لم يعد موجودًا</string>
+<string name="failed_to_copy_file">فشل نسخ الملف</string>
+<string name="paste_failed">فشل اللصق</string>
+<string name="conversion_complete">تم التحويل بنجاح</string>
+<string name="repair_xbox_iso">إصلاح Xbox ISO</string>
+<string name="convert_to_standard_iso">تحويل إلى ISO قياسي</string>
+<string name="converted_to_xbox_iso">تم التحويل إلى Xbox ISO</string>
+<string name="list_files_xdvdfs">عرض الملفات (xdvdfs ls)</string>
+<string name="tree_view_xdvdfs">عرض الشجرة (xdvdfs tree)</string>
+<string name="md5_checksums_xdvdfs">مجموع التحقق MD5 (xdvdfs md5)</string>
+<string name="image_info_xdvdfs">معلومات الصورة (xdvdfs info)</string>
+<string name="extract_file_xdvdfs">استخراج ملف (xdvdfs copy-out)</string>
+<string name="unpack_image_xdvdfs">فك الصورة (xdvdfs unpack)</string>
+<string name="compute_checksum_xdvdfs">حساب مجموع التحقق (xdvdfs checksum)</string>
+<string name="conversion_error">خطأ في التحويل</string>
+<string name="repaired_xbox_iso">تم إصلاح Xbox ISO</string>
+<string name="repair_failed">فشل الإصلاح</string>
+<string name="repair_error">خطأ في الإصلاح</string>
+<string name="converted_to_standard_iso">تم التحويل إلى ISO قياسي</string>
+<string name="conversion_failed">فشل التحويل</string>
+<string name="folder">مجلد</string>
+<string name="selected">محدد</string>
+<string name="cannot_open_folder">لا يمكن فتح المجلد</string>
+<string name="cannot_read_folder">لا يمكن قراءة المجلد</string>
+<string name="access_denied">تم الرفض</string>
+<string name="can_only_run_from_termux">يمكن التشغيل فقط من نشاط Termux</string>
+<string name="create_shortcut">📋 إنشاء اختصار</string>
+<string name="shortcut_created">تم إنشاء الاختصار</string>
+<string name="failed_to_create_shortcut">فشل إنشاء الاختصار</string>
+<string name="list_contents">📋 عرض المحتويات (7z)</string>
+<string name="extract_to_new_folder">📦 استخراج إلى مجلد جديد (7z)</string>
+<string name="open_with_xbox">فتح مع Xbox</string>
+<string name="convert_to_xbox_iso">🔄 تحويل إلى Xbox ISO</string>
+<string name="open_with_ps1">فتح مع PS1</string>
+<string name="restore_to_xodos">⚙️ استعادة إلى XoDos</string>
+<string name="running_with_x11">جاري التشغيل مع X11</string>
+<string name="opening_with_xbox">جاري الفتح مع Xbox</string>
+<string name="opening_with_ps1">جاري الفتح مع PS1</string>
+<string name="listing_contents">جاري عرض محتويات</string>
+<string name="extracting_to">جاري الاستخراج إلى</string>
+<string name="converting_to_xbox_iso">جاري التحويل إلى Xbox ISO</string>
+<string name="converting_to_xbox_iso_format">جاري التحويل إلى تنسيق Xbox ISO</string>
+<string name="restoring_system_archive">جاري استعادة أرشيف النظام</string>
+<string name="supported_file_types">📋 أنواع الملفات المدعومة</string>
+<string name="help_message">الملفات المدعومة:\n\n• ملفات ISO/XISO:\n  - عرض المحتويات مع 7z\n  - استخراج المحتويات إلى مجلد جديد\n  - الفتح مع محاكي Xbox\n  - التحويل إلى تنسيق Xbox ISO\n\n• ملفات CUE/BIN (PS1):\n  - عرض المحتويات مع 7z\n  - استخراج المحتويات إلى مجلد جديد\n  - الفتح مع محاكي PS1\n\n• ملفات الأرشيف (.7z, .rar, .zip, .tar, .gz):\n  - عرض المحتويات مع 7z\n  - استخراج المحتويات إلى مجلد جديد\n\n• ملفات EXE:\n  - التشغيل مع محاكي Windows Wine\n  - إنشاء اختصارات سطح المكتب\n\n• ملفات TAR.XZ/TAR.GZ:\n  - استعادة/تثبيت أرشيفات النظام إلى XoDos\n\n• النسخ/اللصق:\n  - اضغط مطولاً على أي ملف/مجلد للخيارات\n  - اختر نسخ\n  - استخدم زر اللصق للصق في المجلد الحالي</string>
+<string name="install">تثبيت</string>
+<string name="install_with_downgrade">تثبيت مع التخفيض</string>
+<string name="execute_in_terminal">تنفيذ في الطرفية</string>
+<string name="select_mode">اختر الوضع</string>
+<string name="no_files_selected">لم يتم تحديد ملفات</string>
+<string name="selected_files">لا توجد إجراءات متاحة لنوع الملف هذا: %d</string>
+<string name="toolbox_fm">مدير الملفات</string>
+<string name="pack_selected">حزم الملفات المحددة</string>
+<string name="clear_selection">مسح التحديد</string>
+<string name="deb_package">حزمة DEB: %s</string>
+<string name="installation_method">طريقة التثبيت</string>
+<string name="script_file">ملف سكريبت: %s</string>
+<string name="audio_file">ملف صوتي: %s</string>
+<string name="playing_audio">جاري تشغيل الصوت: %s</string>
+<string name="executing_script">جاري تنفيذ السكريبت: %s</string>
+<string name="installing_package">جاري تثبيت الحزمة: %s</string>
+<string name="changing_permissions">جاري تغيير الصلاحيات</string>
+<string name="permissions_changed_count">تم تغيير الصلاحيات لـ %d عنصر</string>
+<string name="failed_change_permissions">فشل تغيير الصلاحيات</string>
+<string name="packing_directory">جاري حزم المجلد إلى %s</string>
+<string name="select_directory_pack">الرجاء اختيار مجلد للحزم</string>
+<string name="file_types">أنواع الملفات</string>
+<string name="deb_files">ملفات DEB</string>
+<string name="script_files">ملفات السكريبت</string>
+<string name="audio_files">الملفات الصوتية</string>
+<string name="document_files">ملفات المستندات</string>
+<string name="spreadsheet_files">ملفات الجداول</string>
+<string name="presentation_files">ملفات العروض</string>
+<string name="database_files">ملفات قواعد البيانات</string>
+<string name="font_files">ملفات الخطوط</string>
+<string name="web_files">ملفات الويب</string>
+<string name="programming_files">ملفات البرمجة</string>
+<string name="install_in_proot">التثبيت في PRoot 🐧</string>
+<string name="install_normally">التثبيت العادي الأصلي</string>
+<string name="change_permissions">تغيير/إصلاح صلاحيات التنفيذ</string>
+<string name="open_with_mpv">فتح مع مشغل MPV</string>
+<string name="no_proot_distro">لم يتم العثور على توزيعة PRoot. الرجاء تثبيت xodos Proot أولاً.</string>
+<string name="installing_in_proot">جاري التثبيت في توزيعة PRoot: %s</string>
+<string name="select_mode_on">🎯 وضع التحديد نشط: اضغط مطولاً على الملفات للتحديد</string>
+<string name="select_mode_off">📁 وضع التحديد</string>
+<string name="copy_selected">نسخ المحدد</string>
+<string name="list_files">عرض الملفات</string>
+<string name="tree_view">عرض الشجرة</string>
+<string name="image_info">معلومات الصورة</string>
+<string name="unpack_image">فك الصورة</string>
+<string name="extract_to_folder">استخراج إلى مجلد</string>
+<string name="pack_with_xdvdfs">الحزم مع xdvdfs</string>
+<string name="pack_folder">حزم المجلد</string>
+<string name="pack_iso">حزم ISO</string>
+<string name="copy">نسخ</string>
+<string name="run_in_terminal">تشغيل في الطرفية</string>
+<string name="permissions_changed">تم تغيير الصلاحيات إلى قابلة للتنفيذ</string>
+<string name="delete">حذف</string>
+
+
+<string name="toolbox_wine">حذف البادئة</string>
+<string name="toolbox_clean_wine">تنظيف</string>
+<string name="confirm_delete">تأكيد الحذف</string>
+<string name="delete_wine_prefix_warning">هل أنت متأكد أنك تريد حذف بادئة Wine؟ لا يمكن التراجع عن هذا الإجراء.</string>
+<string name="wine_prefix_deleted">تم حذف بادئة Wine بنجاح ✅</string>
+<string name="error_no_wineprefix_in_conf">تعذر العثور على WINEPREFIX في wine_path.conf ⚠️</string>
+
+</resources>

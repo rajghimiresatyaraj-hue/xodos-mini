@@ -1,0 +1,527 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!DOCTYPE resources [<!ENTITY TERMUX_PACKAGE_NAME "com.termux"><!ENTITY TERMUX_APP_NAME "XoDos"><!ENTITY TERMUX_API_APP_NAME "Termux:API"><!ENTITY TERMUX_BOOT_APP_NAME "Termux:Boot"><!ENTITY TERMUX_FLOAT_APP_NAME "Termux:Float"><!ENTITY TERMUX_STYLING_APP_NAME "Termux:Styling"><!ENTITY TERMUX_TASKER_APP_NAME "Termux:Tasker"><!ENTITY TERMUX_WIDGET_APP_NAME "Termux:Widget">]>
+<resources>
+    <string name="application_name">XoDos</string>
+    <string name="shared_user_label">user</string>
+    <!-- Разрешение Termux RUN_COMMAND -->
+    <string name="permission_run_command_label">Выполнение команд в среде &TERMUX_APP_NAME;</string>
+    <string name="permission_run_command_description">&TERMUX_APP_NAME; выполняет произвольные команды в среде и имеет доступ к файлам</string>
+
+
+    <!-- Установка пакетов Termux Bootstrap -->
+    <string name="bootstrap_installer_body">Установка пакетов bootstrap…</string>
+    <string name="bootstrap_error_title">Невозможно установить bootstrap</string>
+    <string name="bootstrap_error_body">&TERMUX_APP_NAME; не смог установить пакеты bootstrap.</string>
+    <string name="bootstrap_error_abort">Прервать</string>
+    <string name="bootstrap_error_try_again">Попробовать снова</string>
+    <string name="bootstrap_error_not_primary_user_message">&TERMUX_APP_NAME;&TERMUX_APP_NAME;" может быть запущен только как основной пользователь. Бинарные файлы bootstrap скомпилированы для жестко заданного пути $PREFIX и не могут быть установлены по любому другому пути, кроме:%1$s."</string>
+    <string name="bootstrap_error_installed_on_portable_sd">&TERMUX_APP_NAME;&TERMUX_APP_NAME;" не может быть установлен на портативную/внешнюю/съемную SD-карту на вашем устройстве. Бинарные файлы bootstrap скомпилированы для жестко заданного пути $PREFIX и не могут быть установлены по любому другому пути, кроме:%1$s."</string>
+
+
+    <!-- Боковая панель терминала и ярлыки -->
+    <string name="action_new_session">Новая сессия</string>
+    <string name="action_new_session_failsafe">Аварийный режим</string>
+    <string name="title_max_terminals_reached">Достигнуто максимальное количество терминалов</string>
+    <string name="msg_max_terminals_reached">Закройте существующие перед созданием новых.</string>
+
+    <string name="title_rename_session">Установить имя сессии</string>
+    <string name="action_rename_session_confirm">Установить</string>
+    <string name="title_create_named_session">Новая именованная сессия</string>
+    <string name="action_create_named_session_confirm">Создать</string>
+
+    <string name="action_toggle_soft_keyboard">Клавиатура</string>
+    <string name="action_toggle_tool_box">Инструменты</string>
+
+    <string name="msg_enabling_terminal_toolbar">Включение панели инструментов терминала</string>
+    <string name="msg_disabling_terminal_toolbar">Отключение панели инструментов терминала</string>
+
+
+    <!-- Всплывающее окно терминала -->
+    <string name="action_select_url">Выбрать URL</string>
+    <string name="title_select_url_dialog">Нажмите на URL, чтобы скопировать, или долгое нажатие, чтобы открыть</string>
+    <string name="title_select_url_none_found">В терминале не найдено URL.</string>
+    <string name="msg_select_url_copied_to_clipboard">URL скопирован в буфер обмена</string>
+
+    <string name="action_share_transcript">Поделиться транскриптом</string>
+    <string name="title_share_transcript">Транскрипт терминала</string>
+    <string name="title_share_transcript_with">Отправить транскрипт:</string>
+
+    <string name="action_share_selected_text">Поделиться выделенным текстом</string>
+    <string name="title_share_selected_text">Текст терминала</string>
+    <string name="title_share_selected_text_with">Отправить выделенный текст:</string>
+
+    <string name="action_autofill_password">Автозаполнение пароля</string>
+
+    <string name="action_reset_terminal">Сбросить</string>
+    <string name="msg_terminal_reset">Терминал сброшен</string>
+
+    <string name="action_kill_process">Убить процесс (%d)</string>
+    <string name="title_confirm_kill_process">Действительно завершить эту сессию?</string>
+
+    <string name="action_style_terminal">Стиль</string>
+    <string name="action_toggle_keep_screen_on">Не выключать экран</string>
+    <string name="action_open_help">Помощь</string>
+    <string name="action_open_settings">Настройки</string>
+    <string name="action_recover_storage">Восстановление</string>
+    <string name="action_backup_storage">Резервное копирование</string>
+
+    <string name="action_report_issue">Сообщить о проблеме</string>
+    <string name="msg_generating_report">Генерация отчета</string>
+    <string name="msg_add_termux_debug_info">Добавить отладочную информацию Termux в отчет?</string>
+
+    <string name="error_styling_not_installed">Приложение &TERMUX_STYLING_APP_NAME; не установлено.</string>
+    <string name="action_styling_install">Установить</string>
+
+
+    <!-- Уведомления Termux -->
+    <string name="notification_action_exit">Выход</string>
+    <string name="notification_action_wake_lock">Заблокировать экран</string>
+    <string name="notification_action_wake_unlock">Разблокировать экран</string>
+
+
+    <!-- TermuxService -->
+    <string name="error_display_over_other_apps_permission_not_granted_to_start_terminal">&TERMUX_APP_NAME;
+        требует
+        разрешения \"Отображение поверх других приложений\" для запуска сессий терминала из фона на Android >= 10.
+        Предоставьте его в Настройки -> Приложения -> &TERMUX_APP_NAME; -> Дополнительно</string>
+    <string name="error_termux_service_invalid_execution_command_runner">Недопустимый исполнитель команды для TermuxService: `%1$s`</string>
+    <string name="error_termux_service_unsupported_execution_command_runner">Неподдерживаемый исполнитель команды для TermuxService: `%1$s`</string>
+    <string name="error_termux_service_unsupported_execution_command_shell_create_mode">Неподдерживаемый режим создания оболочки для TermuxService: `%1$s`</string>
+    <string name="error_termux_service_execution_command_shell_name_unset">Имя оболочки не установлено, но передан режим создания оболочки `%1$s`</string>
+
+
+    <!-- Termux RunCommandService -->
+    <string name="error_run_command_service_invalid_intent_action">Недопустимое действие Intent для RunCommandService: `%1$s`</string>
+    <string name="error_run_command_service_invalid_execution_command_runner">Недопустимый исполнитель команды для RunCommandService: `%1$s`</string>
+    <string name="error_run_command_service_mandatory_extra_missing">Обязательный параметр отсутствует для RunCommandService: \"%1$s\"</string>
+    <string name="error_run_command_service_api_help">Посетите %1$s для получения дополнительной информации об использовании Intent RUN_COMMAND.</string>
+
+
+    <!-- Получатель файлов Termux -->
+    <string name="title_file_received">Сохранить файл в ~/downloads/</string>
+    <string name="action_file_received_edit">Редактировать</string>
+    <string name="action_file_received_open_directory">Открыть директорию</string>
+
+
+    <!-- Разное -->
+    <string name="error_termux_service_start_failed_general">Не удалось запустить TermuxService. Проверьте logcat для получения сообщения об ошибке.</string>
+    <string name="error_termux_service_start_failed_bg">Не удалось запустить TermuxService, пока приложение находится в фоне, из-за ограничений Android.</string>
+
+
+    <!-- Настройки Termux -->
+    <string name="title_activity_termux_settings">Настройки &TERMUX_APP_NAME;</string>
+
+    <!-- Настройки приложения Termux -->
+    <string name="termux_preferences_title">Настройки &TERMUX_APP_NAME;</string>
+    <string name="termux_preferences_summary">Настройки для приложения &TERMUX_APP_NAME;</string>
+
+    <!-- Настройки отладки -->
+    <string name="termux_debugging_preferences_title">Отладка</string>
+    <string name="termux_debugging_preferences_summary">Настройки для отладки</string>
+
+    <!-- Категория логирования -->
+    <string name="termux_logging_header">Логирование</string>
+
+    <!-- Уровень логирования -->
+    <string name="termux_log_level_title">Уровень логирования</string>
+
+    <!-- Логирование клавиш Terminal View -->
+    <string name="termux_terminal_view_key_logging_enabled_title">Логирование клавиш Terminal View</string>
+    <string name="termux_terminal_view_key_logging_enabled_off">Логи не будут содержать записи о клавишах Terminal View. (По умолчанию)</string>
+    <string name="termux_terminal_view_key_logging_enabled_on">Логи logcat будут содержать записи о клавишах Terminal View.
+                    Это очень подробно и должно быть отключено в обычных обстоятельствах, иначе это может вызвать проблемы с производительностью.</string>
+
+    <!-- Уведомления об ошибках плагинов -->
+    <string name="termux_plugin_error_notifications_enabled_title">Уведомления об ошибках плагинов</string>
+    <string name="termux_plugin_error_notifications_enabled_off">Отключить всплывающие сообщения и уведомления об ошибках плагинов.</string>
+    <string name="termux_plugin_error_notifications_enabled_on">Показывать всплывающие сообщения и уведомления об ошибках плагинов. (По умолчанию)</string>
+
+    <!-- Уведомления о сбоях -->
+    <string name="termux_crash_report_notifications_enabled_title">Уведомления о сбоях</string>
+    <string name="termux_crash_report_notifications_enabled_off">Отключить уведомления о сбоях.</string>
+    <string name="termux_crash_report_notifications_enabled_on">Показывать уведомления о сбоях. (По умолчанию)</string>
+
+
+    <!-- Настройки ввода-вывода терминала -->
+    <string name="termux_terminal_io_preferences_title">Ввод-вывод терминала</string>
+    <string name="termux_terminal_io_preferences_summary">Настройки для ввода-вывода терминала</string>
+
+    <!-- Категория клавиатуры -->
+    <string name="termux_keyboard_header">Клавиатура</string>
+
+    <!-- Программная клавиатура -->
+    <string name="termux_soft_keyboard_enabled_title">Программная клавиатура включена</string>
+    <string name="termux_soft_keyboard_enabled_off">Программная клавиатура будет отключена.</string>
+    <string name="termux_soft_keyboard_enabled_on">Программная клавиатура будет включена. (По умолчанию)</string>
+
+    <!-- Программная клавиатура только при отсутствии аппаратной -->
+    <string name="termux_soft_keyboard_enabled_only_if_no_hardware_title">Программная клавиатура только при отсутствии аппаратной</string>
+    <string name="termux_soft_keyboard_enabled_only_if_no_hardware_off">Программная клавиатура будет включена, даже если
+                    подключена аппаратная клавиатура. (По умолчанию)</string>
+    <string name="termux_soft_keyboard_enabled_only_if_no_hardware_on">Программная клавиатура будет включена только при
+                    отсутствии подключенной аппаратной клавиатуры.</string>
+
+
+    <!-- Настройки Terminal View -->
+    <string name="termux_terminal_view_preferences_title">Terminal View</string>
+    <string name="termux_terminal_view_preferences_summary">Настройки для Terminal View</string>
+
+    <!-- Категория View -->
+    <string name="termux_terminal_view_view_header">Вид</string>
+
+    <!-- Настройка отступов Terminal View -->
+    <string name="termux_terminal_view_terminal_margin_adjustment_title">Настройка отступов Terminal View</string>
+    <string name="termux_terminal_view_terminal_margin_adjustment_off">Настройка отступов Terminal View будет отключена.</string>
+    <string name="termux_terminal_view_terminal_margin_adjustment_on">Настройка отступов Terminal View будет включена.
+                    Она должна быть включена, чтобы попытаться исправить проблему, когда программная клавиатура перекрывает часть дополнительных клавиш/терминала.
+                    Если это вызывает мерцание экрана на вашем устройстве, отключите ее. (По умолчанию)</string>
+
+
+    <!-- Настройки приложения Termux:API -->
+    <string name="termux_api_preferences_title">Настройки &TERMUX_API_APP_NAME;</string>
+    <string name="termux_api_preferences_summary">Настройки для приложения &TERMUX_API_APP_NAME;</string>
+
+
+    <!-- Настройки приложения Termux:Float -->
+    <string name="termux_float_preferences_title">Настройки &TERMUX_FLOAT_APP_NAME;</string>
+    <string name="termux_float_preferences_summary">Настройки для приложения &TERMUX_FLOAT_APP_NAME;</string>
+
+
+    <!-- Настройки приложения Termux:Tasker -->
+    <string name="termux_tasker_preferences_title">Настройки &TERMUX_TASKER_APP_NAME;</string>
+    <string name="termux_tasker_preferences_summary">Настройки для приложения &TERMUX_TASKER_APP_NAME;</string>
+
+
+    <!-- Настройки приложения Termux:Widget -->
+    <string name="termux_widget_preferences_title">Настройки &TERMUX_WIDGET_APP_NAME;</string>
+    <string name="termux_widget_preferences_summary">Настройки для приложения &TERMUX_WIDGET_APP_NAME;</string>
+
+
+    <!-- О программе -->
+    <string name="about_preference_title">О программе</string>
+
+    <!-- Пожертвовать -->
+    <string name="donate_preference_title">Пожертвовать</string>
+    <!-- TODO: Удалить или изменить этот текст-заполнитель -->
+    <string name="hello_blank_fragment">Привет, пустой фрагмент</string>
+    <string name="file_cpy_success">файл успешно скопирован</string>
+    <string name="file_cpy_override">файл перезаписан</string>
+    <string name="file_cpy_fail">файл не может быть записан по указанному пути</string>
+    <string name="exit_toast_text">нажмите еще раз для выхода из приложения</string>
+    <string name="no_such_file">файл не найден</string>
+    <string name="not_executable">не является исполняемым</string>
+    <string name="select_command_first">выберите файл для запуска</string>
+    <string name="apply_display_over_other_app_permission">сначала предоставьте разрешение на отображение поверх других приложений</string>
+    <string name="open_terminal">открыть терминал</string>
+    <string name="terminate_current_process">убить текущий запущенный процесс</string>
+    <string name="unlock_layout">разблокировать слайдер экрана</string>
+    <string name="raise_termux_app">поднять приложение Termux</string>
+    <string name="add_menu_item">добавить элемент в меню плавающего шара</string>
+    <string name="hide_terminal">скрыть терминал</string>
+    <string name="set_dinput">dinput</string>
+    <string name="set_xinput">xinput</string>
+    <string name="select_gamepad_input_mode">выберите тип контроллера для геймпада</string>
+    <string name="ready_set_mobox_env">Установка системы XoDos займет некоторое время, пожалуйста, подождите после выбора типа управления, пока приложение не завершит работу автоматически. Если оно остается открытым дольше 5 минут, закройте его вручную и прочитайте ошибку в терминале или из лога ошибок в папке загрузок. Установка запросит разрешение, пожалуйста, предоставьте его и подождите, наслаждаясь чашкой кофе,,.от XOD M.aleiwi</string>
+    <string name="yes">да</string>
+    <string name="cancel">отмена</string>
+    <string name="executable_file">исполняемый файл</string>
+    <string name="remove_shortcut">удалить этот ярлык?</string>
+    <string name="remove">удалить</string>
+    <string name="invalid_config">неверная конфигурация</string>
+    <string name="toolbox_button_text2">НАЧИНАТЬ</string>
+    <string name="toolbox_ai">ИИ</string>
+<string name="toolbox_xodos">XoDos</string>
+<string name="toolbox_proot">Proot</string>
+<string name="toolbox_kali">Kali</string>
+<string name="toolbox_switch">Сменить пользователя</string>
+<string name="toolbox_settings">Настройки</string>
+<string name="toolbox_wine_glibc">Wine-Glibc</string>
+<string name="toolbox_wine_bionic">Wine-Bionic</string>
+<string name="toolbox_xbox">Xbox</string>
+<string name="toolbox_backup">Резервная копия</string>
+<string name="toolbox_update">Обновить</string>
+<string name="toolbox_restore">Установить/Восстановить </string>
+
+<string name="choose_wine_env">Выбрать окружение Wine</string>
+<string name="wine_glibc">Wine Glibc</string>
+<string name="wine_bionic">Wine Bionic</string>
+<string name="wine_glibc_missing">Сначала установите Wine Glibc! ⚠️</string>
+<string name="wine_bionic_missing">Сначала установите Wine Bionic! ⚠️</string>
+<string name="next">Далее ▶️</string>
+<string name="finish_tutorial">Завершить 🏁</string>
+<string name="toolbox_wizard">Быстрые настройки</string>
+<string-array name="tutorial_steps">
+    <item>XoDos🖥️: это быстрый нативный Linux-десктоп для Android</item>
+    <item>Proot🐧: Запуск полноценных дистрибутивов Linux с root-доступом и поддержкой приложений</item>
+    <item>Kali🐉Linux: Полный комплект для тестирования на проникновение с 100+ инструментами безопасности</item>
+    <item>Wine🍷Glibc: Эмуляция Windows с поддержкой большинства Android-устройств (если не Snapdragon — используйте VirGl)</item>
+    <item>Wine🍷Bionic: Эмуляция Windows с обёрткой драйвера (если не Snapdragon — используйте wrapper)</item>
+    <item>Удалить 🗑️ префикс Wine🍷: Здесь вы можете удалить контейнер Wine или установленный префикс для исправления проблем системы Windows и установки свежей версии Wine</item>
+    <item>Файловый менеджер📁: навигация и управление файлами, извлечение, установка, восстановление и многое другое</item>
+<item>Termux:виджеты📃: создавайте ярлыки прямо на главный экран Android для более простого и быстрого запуска скриптов/приложений</item>
+
+
+            <item>Termux:widgets: make shortcuts directly to android launcher to make running scripts easier</item>
+    <item>Настройки⚙️: Настройка версий Wine/DXVK/Box и системных драйверов</item>
+    <item>AI🤖Чат: Локальный приватный ИИ с поддержкой DeepSeek, Llama и 100+ моделей</item>
+    <item>Восстановить♻️: Установите обновления XoDos и другие системы, такие как Kali/Proot</item>
+    <item>Резервная копия📥: Полная моментальная копия системы для передачи/восстановления</item>
+    <item>Быстрые настройки🪄: помогают новичкам быстро настроить Wine/Windows (драйверы, DXVK, wineD3D)</item>
+    <item>ярлыки🎮: помогает настраивать приложения и игры Wine/Windows и открывать их напрямую</item>
+    <item>Переключить👥: Переключение между контейнерами пользователей</item>
+    <item>Добавить кнопку➕: Создание ярлыков для скриптов/приложений/python</item>
+   <item>Обновление⏫: установка обновлений без потери данных или переустановки системы. Помогает исправить ошибки</item>
+    <item>Удалить❌Wine🍷: полное удаление Wine/Windows из приложения⚠️для освобождения места</item>
+  </string-array>
+
+  <string name="modern_android_title">⚠️Обнаружен современный Android</string>
+  <string name="cpu_title">Тип процессора</string>
+  <string name="wine_title">Тип Wine🍷</string>
+  <string name="dxvk_title">Выбор обёртки DirectX</string>
+  <string name="driver_title">Выбор драйвера</string>
+  <string name="cores_title">Распределение ядер CPU</string>
+  <string name="wizard_complete_title">Мастер😁👌завершён✅</string>
+  <string name="error_title">Ошибка</string>
+  <string name="modern_android_message">⚠️Ваша система: Android 11 или выше.\n\nЧтобы предотвратить закрытие приложения, отключите🛑Phantom Process Killer:\n\n%s</string>
+  <string name="cpu_message">Какой у вас процессор?</string>
+  <string name="wine_message">Выберите версию Wine🍷:</string>
+  <string name="error_no_dxvk">Нет❌файлов DXVK в %s</string>
+  <string name="error_no_driver">Нет❌файлов драйверов в %s</string>
+  <string name="wizard_complete_message">♻️xodwine.cfg сохранён в:\n%s\n\nЗапустить Windows сейчас✅.</string>
+  <string name="error_save_config">⚠️Ошибка сохранения конфига:\n%s</string>
+  <string name="ok">OK</string>
+  <string name="snapdragon">Snapdragon</string>
+  <string name="other">Другой</string>
+  <string name="glibc">🍷glibc</string>
+  <string name="bionic">🍷bionic</string>
+  
+  <string-array name="core_options">
+    <item>1 ядро</item>
+    <item>2 ядра</item>
+    <item>3 ядра</item>
+    <item>4 ядра</item>
+    <item>5 ядер</item>
+    <item>6 ядер</item>
+    <item>7 ядер</item>
+    <item>8 ядер</item>
+  </string-array>
+
+  <string name="clean_wine_title">Выберите Wine для удаления</string>
+  <string name="clean_wine_warning">Внимание ⚠️ Это безвозвратно удалит❌Wine и его файлы из приложения.⚠️Освободит место. Продолжить?</string>
+  <string name="delete_glibc">🗑️Удалить Glibc❌</string>
+  <string name="delete_bionic">🗑️Удалить Bionic❌</string>
+  <string name="cleanup_completed">Очистка завершена✅</string>
+  <string name="update_confirmation_title">Обновление/Установка системы</string>
+  <string name="update_confirmation_message">Система будет обновлена. Если XoDos не установлен, он будет инсталлирован. Продолжить?</string>
+  <string name="button_proceed">Продолжить</string>
+  <string name="install_xodos_title">Установка/Обновление XoDos</string>
+  <string name="install_preparing">Подготовка…</string>
+  <string name="install_progress_message">Установка… %d%%</string>
+  <string name="install_complete">✅ Установка завершена!</string>
+  <string name="install_error">Ошибка установки</string>
+  <string name="install_failed">Ошибка установки XoDos: %s</string>
+  <string name="launch_xodos_command">/data/data/com.termux/files/usr/bin/xodos\n</string>
+  <string name="cleanup_error">Ошибка: %s</string>
+  <string name="install_copying">Копирование файлов…</string>
+  <string name="install_extracting">Обновление системы…</string>
+  <string name="install_finalizing">Завершение…</string>
+  <string name="stop_desktop_title">Выйти и остановить 🛑 Wine и Рабочий стол?</string>
+  
+  <!-- Russian Translation -->
+<string name="toolbox_shortcuts">Ярлыки 🎮</string>
+  
+    <!-- XoDos Shortcuts -->
+    <string name="desktop_shortcuts">Ярлыки рабочего стола</string>
+    <string name="close">Закрыть</string>
+    <string name="refresh">Обновить</string>
+    <string name="no_shortcuts_found">Ярлыки не найдены</string>
+    <string name="launch">Открыть▶️</string>
+    <string name="launch_app_title">Запустить %1$s</string>
+    <string name="launch_confirmation_message">Запустить с %1$s?\n\nВы можете изменить тип Wine в настройках XoDos.</string>
+    <string name="launching_app">Запуск %1$s</string>
+    <string name="launch_success">%1$s запущен</string>
+    <string name="launch_failed">Ошибка запуска %1$s</string>
+    <string name="launch_error">Ошибка запуска</string>
+    <string name="launch_error_detailed">Ошибка запуска %1$s\n\nИсключение: %2$s\n\nСообщение: %3$s</string>
+    <string name="view_logs">Просмотреть логи</string>
+    <string name="check_logcat">Проверить logcat для детальных логов</string>
+    <string name="delete_shortcut">Удалить ярлык</string>
+    <string name="delete_confirmation">Вы уверены, что хотите удалить %1$s?</string>
+    <string name="deleted">Удалено</string>
+    <string name="delete_failed">Ошибка удаления</string>
+    <string name="wine_type_glibc">Glibc Wine</string>
+    <string name="wine_type_bionic">Bionic Wine</string>
+    <string name="error_reading_file">Ошибка чтения %1$s</string>
+    
+    <!-- X11 Monitor check -->
+    <string name="failed_to_open_exe">⁉️ Ошибка открытия %1$s.exe
+попробуйте открыть внутри режима Рабочий стол</string>
+
+    <!-- shortcuts settings -->
+    <string name="settings">Настройки⚙️</string>
+    <string name="app_settings_title">Настройки для %s</string>
+    <string name="save">Сохранить💾</string>
+    <string name="settings_saved">Настройки сохранены</string>
+    <string name="reset_settings">Сбросить настройки</string>
+    <string name="applying_settings">Применение настроек...</string>
+    
+    <!-- XoDos Wizard Strings -->
+    <string name="xodos_wizard_title">Настройки XoDos Wine</string>
+    <string name="phantom_killer_warning_title">Отключить 🚫 Фантомный убийцу процессов</string>
+    <string name="phantom_killer_warning_message">⚠️ Android 11+ может убивать фоновые процессы.\n\nСледуйте инструкции ниже чтобы отключить Фантомного убийцу процессов используя одну из ссылок.</string>
+    <string name="github_button">GitHub</string>
+    <string name="telegram_button">Telegram</string>
+    <string name="youtube_button">YouTube🖥️</string>
+    <string name="browser_open_failed">Ошибка открытия браузера: %s</string>
+    <string name="restart_required_title">Требуется перезагрузка</string>
+    <string name="restart_required_message">⚠️Смена драйверов требует сервер и перезапуск Wine. Продолжить?</string>
+    <string name="ok_button">OK</string>
+    <string name="cancel_button">Отмена</string>
+    <string name="wine_processes_stopped">Процессы Wine остановлены</string>
+    <string name="error_saving_config">Ошибка сохранения конфигурации: %s</string>
+    <string name="error_reading_wine_config">Ошибка чтения конфигурации wine: %s</string>
+
+    <!-- File Manager Strings -->
+    <string name="file_manager_title">📂 Файловый менеджер</string>
+    <string name="back">⬅ Назад</string>
+    <string name="forward">➡ Вперед</string>
+    <string name="home">🏠 Домой</string>
+    <string name="paste">📋 Вставить</string>
+    <string name="help">❓ Помощь</string>    
+    
+    <!-- File Operations -->
+    <string name="copied">Скопировано</string>
+    <string name="no_file_to_paste">Нет файла для вставки</string>
+    <string name="source_file_no_longer_exists">Исходный файл больше не существует</string>
+    <string name="failed_to_copy_file">Ошибка копирования файла</string>
+    <string name="paste_failed">Ошибка вставки</string>
+    
+    <string name="conversion_complete">Конвертация успешна</string>
+    <string name="repair_xbox_iso">Восстановить ISO Xbox</string>
+    <string name="convert_to_standard_iso">Конвертировать в стандартный ISO</string>
+    <string name="converted_to_xbox_iso">Конвертировано в ISO Xbox</string>
+    
+    <!-- Xbox xdvdfs Options -->
+    <string name="list_files_xdvdfs">Список файлов (xdvdfs ls)</string>
+    <string name="tree_view_xdvdfs">Древовидный вид (xdvdfs tree)</string>
+    <string name="md5_checksums_xdvdfs">MD5 контрольные суммы (xdvdfs md5)</string>
+    <string name="image_info_xdvdfs">Информация об образе (xdvdfs info)</string>
+    <string name="extract_file_xdvdfs">Извлечь файл (xdvdfs copy-out)</string>
+    <string name="unpack_image_xdvdfs">Распаковать образ (xdvdfs unpack)</string>
+    <string name="compute_checksum_xdvdfs">Вычислить контрольную сумму (xdvdfs checksum)</string>
+    <string name="conversion_error">Ошибка конвертации</string>
+    <string name="repaired_xbox_iso">Восстановлен ISO Xbox</string>
+    <string name="repair_failed">Ошибка восстановления</string>
+    <string name="repair_error">Ошибка восстановления</string>
+    <string name="converted_to_standard_iso">Конвертировано в стандартный ISO</string>
+    <string name="conversion_failed">Ошибка конвертации</string>    
+    
+    <!-- File Types -->
+    <string name="folder">Папка</string>
+    <string name="selected">Выбрано</string>
+    
+    <!-- Error Messages -->
+    <string name="cannot_open_folder">Не удается открыть папку</string>
+    <string name="cannot_read_folder">Не удается прочитать папку</string>
+    <string name="access_denied">Доступ запрещен</string>
+    <string name="can_only_run_from_termux">Можно запускать только из активности Termux</string>
+    
+    <!-- EXE Options -->
+    <string name="create_shortcut">📋 Создать ярлык</string>
+    <string name="shortcut_created">Ярлык создан</string>
+    <string name="failed_to_create_shortcut">Ошибка создания ярлыка</string>
+    
+    <!-- Archive Options -->
+    <string name="list_contents">📋 Список содержимого (7z)</string>
+    <string name="extract_to_new_folder">📦 Извлечь в новую папку (7z)</string>
+    <string name="open_with_xbox">Открыть с Xbox</string>
+    <string name="convert_to_xbox_iso">🔄 Конвертировать в ISO Xbox</string>
+    <string name="open_with_ps1">Открыть с PS1</string>
+    <string name="restore_to_xodos">⚙️ Восстановить в XoDos</string>
+    
+    <!-- Command Messages -->
+    <string name="running_with_x11">Запуск с X11</string>
+    <string name="opening_with_xbox">Открытие с Xbox</string>
+    <string name="opening_with_ps1">Открытие с PS1</string>
+    <string name="listing_contents">Список содержимого</string>
+    <string name="extracting_to">Извлечение в</string>
+    <string name="converting_to_xbox_iso">Конвертация в ISO Xbox</string>
+    <string name="converting_to_xbox_iso_format">Конвертация в формат ISO Xbox</string>
+    <string name="restoring_system_archive">Восстановление системного архива</string>
+    
+    <!-- Help Dialog -->
+    <string name="supported_file_types">📋 Поддерживаемые типы файлов</string>
+    <string name="help_message">Поддерживаемые файлы:\n\n• ISO/XISO файлы:\n  - Список содержимого с 7z\n  - Извлечение содержимого в новую папку\n  - Открытие с эмулятором Xbox\n  - Конвертация в формат ISO Xbox\n\n• CUE/BIN файлы (PS1):\n  - Список содержимого с 7z\n  - Извлечение содержимого в новую папку\n  - Открытие с эмулятором PS1\n\n• Архивные файлы (.7z, .rar, .zip, .tar, .gz):\n  - Список содержимого с 7z\n  - Извлечение содержимого в новую папку\n\n• EXE файлы:\n  - Запуск с эмулятором Wine Windows\n  - Создание ярлыков на рабочем столе\n\n• TAR.XZ/TAR.GZ файлы:\n  - Восстановление/установка системных архивов в XoDos\n\n• Копировать/Вставить:\n  - Долгое нажатие на любой файл/папку для опций\n  - Выберите Копировать\n  - Используйте кнопку Вставить для вставки в текущую папку</string>
+    
+    <string name="install">Установить</string>
+    <string name="install_with_downgrade">Установить с понижением версии</string>
+
+
+    <string name="execute_in_terminal">Выполнить в терминале</string>
+
+ 
+    <string name="select_mode">Выбрать режим</string>
+ 
+ 
+    <string name="no_files_selected">Файлы не выбраны</string>
+    <string name="selected_files">Нет доступных действий для этого типа файла: %d</string>
+<string name="toolbox_fm">Файловый менеджер</string>
+    <string name="pack_selected">Упаковать выбранные файлы</string>
+    <string name="clear_selection">Очистить выбор</string>
+    <string name="deb_package">DEB пакет: %s</string>
+    <string name="installation_method">Метод установки</string>
+    <string name="script_file">Файл скрипта: %s</string>
+    <string name="audio_file">Аудио файл: %s</string>
+    <string name="playing_audio">Воспроизведение аудио: %s</string>
+    <string name="executing_script">Выполнение скрипта: %s</string>
+    <string name="installing_package">Установка пакета: %s</string>
+    <string name="changing_permissions">Изменение прав</string>
+    <string name="permissions_changed_count">Права изменены для %d элементов</string>
+    <string name="failed_change_permissions">Ошибка изменения прав</string>
+    <string name="packing_directory">Упаковка директории в %s</string>
+    <string name="select_directory_pack">Пожалуйста выберите директорию для упаковки</string>
+    <string name="file_types">Типы файлов</string>
+    <string name="deb_files">DEB файлы</string>
+    <string name="script_files">Файлы скриптов</string>
+    <string name="audio_files">Аудио файлы</string>
+    <string name="document_files">Файлы документов</string>
+    <string name="spreadsheet_files">Файлы таблиц</string>
+    <string name="presentation_files">Файлы презентаций</string>
+    <string name="database_files">Файлы баз данных</string>
+    <string name="font_files">Файлы шрифтов</string>
+    <string name="web_files">Веб файлы</string>
+    <string name="programming_files">Файлы программирования</string>
+    
+    <string name="install_in_proot">Установить в PRoot 🐧</string>
+    <string name="install_normally">Установить обычным способом</string>
+    <string name="change_permissions">Изменить/Исправить права выполнения</string>
+    <string name="open_with_mpv">Открыть с плеером MPV</string>
+    <string name="no_proot_distro">PRoot дистрибутив не найден. Пожалуйста установите xodos Proot сначала.</string>
+    <string name="installing_in_proot">Установка в PRoot дистрибутив: %s</string>
+    <string name="select_mode_on">🎯 Режим выбора ВКЛ: Долгое нажатие на файлы для выбора</string>
+    <string name="select_mode_off">📁 Режим выбора</string>
+    <string name="copy_selected">Копировать выбранное</string>
+    
+    <string name="list_files">Список файлов</string>
+    <string name="tree_view">Древовидный вид</string>
+    <string name="image_info">Информация об образе</string>
+    <string name="unpack_image">Распаковать образ</string>
+    <string name="extract_to_folder">Извлечь в папку</string>
+    <string name="pack_with_xdvdfs">Упаковать с xdvdfs</string>
+    <string name="pack_folder">Упаковать папку</string>
+    <string name="pack_iso">Упаковать ISO</string>
+    <!-- Add these missing strings to your strings.xml -->
+<string name="copy">Копировать</string>
+<string name="run_in_terminal">Запустить в терминале</string>
+<string name="permissions_changed">Права изменены на исполняемые</string>
+<string name="delete">Удалить</string>
+    <!-- Wine Options -->
+
+<string name="toolbox_wine">Удалить Префикс</string>
+<string name="toolbox_clean_wine">Очистка</string>
+<string name="confirm_delete">Подтвердить Удаление</string>
+<string name="delete_wine_prefix_warning">Вы уверены, что хотите удалить префикс Wine? Это действие нельзя отменить.</string>
+<string name="wine_prefix_deleted">Префикс Wine успешно удалён ✅</string>
+<string name="error_no_wineprefix_in_conf">Не удалось найти WINEPREFIX в wine_path.conf ⚠️</string>
+</resources>

@@ -1,0 +1,486 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!DOCTYPE resources [<!ENTITY TERMUX_PACKAGE_NAME "com.termux"><!ENTITY TERMUX_APP_NAME "XoDos"><!ENTITY TERMUX_API_APP_NAME "Termux:API"><!ENTITY TERMUX_BOOT_APP_NAME "Termux:Boot"><!ENTITY TERMUX_FLOAT_APP_NAME "Termux:Float"><!ENTITY TERMUX_STYLING_APP_NAME "Termux:Styling"><!ENTITY TERMUX_TASKER_APP_NAME "Termux:Tasker"><!ENTITY TERMUX_WIDGET_APP_NAME "Termux:Widget">]>
+<resources>
+    <string name="application_name">XoDos</string>
+    <string name="shared_user_label">user</string>
+    <!-- Termux RUN_COMMAND permission -->
+    <string name="permission_run_command_label">&TERMUX_APP_NAME; वातावरण में कमांड चलाएं</string>
+    <string name="permission_run_command_description">&TERMUX_APP_NAME; वातावरण के भीतर मनमाने कमांड निष्पादित करें और फ़ाइलों तक पहुंचें</string>
+
+
+    <!-- Termux Bootstrap Packages Installation -->
+    <string name="bootstrap_installer_body">बूटस्ट्रैप पैकेज स्थापित किए जा रहे हैं…</string>
+    <string name="bootstrap_error_title">बूटस्ट्रैप स्थापित करने में असमर्थ</string>
+    <string name="bootstrap_error_body">&TERMUX_APP_NAME; बूटस्ट्रैप पैकेज स्थापित करने में असमर्थ था।</string>
+    <string name="bootstrap_error_abort">रद्द करें</string>
+    <string name="bootstrap_error_try_again">फिर से प्रयास करें</string>
+    <string name="bootstrap_error_not_primary_user_message">&TERMUX_APP_NAME;&TERMUX_APP_NAME;" केवल प्राथमिक उपयोगकर्ता के रूप में चलाया जा सकता है। बूटस्ट्रैप बाइनरीज़ को हार्डकोडेड $PREFIX पथ के लिए संकलित किया गया है और इसे किसी अन्य पथ पर स्थापित नहीं किया जा सकता है:%1$s।"</string>
+    <string name="bootstrap_error_installed_on_portable_sd">&TERMUX_APP_NAME;&TERMUX_APP_NAME;" आपके डिवाइस पर पोर्टेबल/बाहरी/हटाने योग्य एसडी कार्ड पर स्थापित नहीं किया जा सकता है। बूटस्ट्रैप बाइनरीज़ को हार्डकोडेड $PREFIX पथ के लिए संकलित किया गया है और इसे किसी अन्य पथ पर स्थापित नहीं किया जा सकता है:%1$s।"</string>
+
+
+    <!-- Terminal Sidebar and Shortcuts -->
+    <string name="action_new_session">नया सत्र</string>
+    <string name="action_new_session_failsafe">फेलसेफ</string>
+    <string name="title_max_terminals_reached">अधिकतम टर्मिनल पहुंच गए</string>
+    <string name="msg_max_terminals_reached">नया बनाने से पहले मौजूदा को बंद करें।</string>
+
+    <string name="title_rename_session">सत्र का नाम सेट करें</string>
+    <string name="action_rename_session_confirm">सेट करें</string>
+    <string name="title_create_named_session">नया नामित सत्र</string>
+    <string name="action_create_named_session_confirm">बनाएं</string>
+
+    <string name="action_toggle_soft_keyboard">कीबोर्ड</string>
+    <string name="action_toggle_tool_box">टूलबॉक्स</string>
+
+    <string name="msg_enabling_terminal_toolbar">टर्मिनल टूलबार सक्षम किया जा रहा है</string>
+    <string name="msg_disabling_terminal_toolbar">टर्मिनल टूलबार अक्षम किया जा रहा है</string>
+
+
+    <!-- Terminal Popup -->
+    <string name="action_select_url">URL चुनें</string>
+    <string name="title_select_url_dialog">कॉपी करने के लिए URL पर क्लिक करें या खोलने के लिए लंबे समय तक दबाएं</string>
+    <string name="title_select_url_none_found">टर्मिनल में कोई URL नहीं मिला।</string>
+    <string name="msg_select_url_copied_to_clipboard">URL क्लिपबोर्ड पर कॉपी किया गया</string>
+
+    <string name="action_share_transcript">ट्रांसक्रिप्ट साझा करें</string>
+    <string name="title_share_transcript">टर्मिनल ट्रांसक्रिप्ट</string>
+    <string name="title_share_transcript_with">ट्रांसक्रिप्ट को भेजें:</string>
+
+    <string name="action_share_selected_text">चयनित पाठ साझा करें</string>
+    <string name="title_share_selected_text">टर्मिनल पाठ</string>
+    <string name="title_share_selected_text_with">चयनित पाठ को भेजें:</string>
+
+    <string name="action_autofill_password">पासवर्ड ऑटोफिल करें</string>
+
+    <string name="action_reset_terminal">रीसेट</string>
+    <string name="msg_terminal_reset">टर्मिनल रीसेट</string>
+
+    <string name="action_kill_process">प्रक्रिया को समाप्त करें (%d)</string>
+    <string name="title_confirm_kill_process">क्या वाकई इस सत्र को समाप्त करना चाहते हैं?</string>
+
+    <string name="action_style_terminal">स्टाइल</string>
+    <string name="action_toggle_keep_screen_on">स्क्रीन चालू रखें</string>
+    <string name="action_open_help">सहायता</string>
+    <string name="action_open_settings">सेटिंग्स</string>
+    <string name="action_recover_storage">पुनर्प्राप्ति</string>
+    <string name="action_backup_storage">बैकअप</string>
+
+    <string name="action_report_issue">समस्या रिपोर्ट करें</string>
+    <string name="msg_generating_report">रिपोर्ट जेनरेट की जा रही है</string>
+    <string name="msg_add_termux_debug_info">क्या रिपोर्ट में टर्मक्स डीबग जानकारी जोड़नी है?</string>
+
+    <string name="error_styling_not_installed">&TERMUX_STYLING_APP_NAME; प्लगइन ऐप स्थापित नहीं है।</string>
+    <string name="action_styling_install">स्थापित करें</string>
+
+
+    <!-- Termux Notifications -->
+    <string name="notification_action_exit">बाहर निकलें</string>
+    <string name="notification_action_wake_lock">वेकलॉक प्राप्त करें</string>
+    <string name="notification_action_wake_unlock">वेकलॉक रिलीज़ करें</string>
+
+
+    <!-- TermuxService -->
+    <string name="error_display_over_other_apps_permission_not_granted_to_start_terminal">&TERMUX_APP_NAME;
+        को Android >= 10 पर पृष्ठभूमि से टर्मिनल सत्र शुरू करने के लिए \"अन्य ऐप्स के ऊपर प्रदर्शित करें\" अनुमति की आवश्यकता है।
+        इसे सेटिंग्स -> ऐप्स -> &TERMUX_APP_NAME; -> उन्नत से अनुदान दें</string>
+    <string name="error_termux_service_invalid_execution_command_runner">TermuxService के लिए अमान्य निष्पादन कमांड रनर: `%1$s`</string>
+    <string name="error_termux_service_unsupported_execution_command_runner">TermuxService के लिए असमर्थित निष्पादन कमांड रनर: `%1$s`</string>
+    <string name="error_termux_service_unsupported_execution_command_shell_create_mode">TermuxService के लिए असमर्थित निष्पादन कमांड शेल बनाने का मोड: `%1$s`</string>
+    <string name="error_termux_service_execution_command_shell_name_unset">शेल का नाम सेट नहीं है लेकिन `%1$s` शेल बनाने का मोड पास किया गया है</string>
+
+
+    <!-- Termux RunCommandService -->
+    <string name="error_run_command_service_invalid_intent_action">RunCommandService के लिए अमान्य इंटेंट एक्शन: `%1$s`</string>
+    <string name="error_run_command_service_invalid_execution_command_runner">RunCommandService के लिए अमान्य निष्पादन कमांड रनर: `%1$s`</string>
+    <string name="error_run_command_service_mandatory_extra_missing">RunCommandService के लिए अनिवार्य एक्स्ट्रा गुम है: \"%1$s\"</string>
+    <string name="error_run_command_service_api_help">RUN_COMMAND इंटेंट उपयोग के बारे में अधिक जानकारी के लिए %1$s पर जाएं।</string>
+
+
+    <!-- Termux File Receiver -->
+    <string name="title_file_received">फ़ाइल को ~/downloads/ में सहेजें</string>
+    <string name="action_file_received_edit">संपादित करें</string>
+    <string name="action_file_received_open_directory">डायरेक्टरी खोलें</string>
+
+
+    <!-- Miscellaneous -->
+    <string name="error_termux_service_start_failed_general">TermuxService शुरू करने में विफल। अपवाद संदेश के लिए लॉगकैट जांचें।</string>
+    <string name="error_termux_service_start_failed_bg">ऐप पृष्ठभूमि में होने के कारण TermuxService शुरू करने में विफल।</string>
+
+
+    <!-- Termux Settings -->
+    <string name="title_activity_termux_settings">&TERMUX_APP_NAME; सेटिंग्स</string>
+
+    <!-- Termux App Preferences -->
+    <string name="termux_preferences_title">&TERMUX_APP_NAME; प्राथमिकताएं</string>
+    <string name="termux_preferences_summary">&TERMUX_APP_NAME; ऐप के लिए प्राथमिकताएं</string>
+
+    <!-- Debugging Preferences -->
+    <string name="termux_debugging_preferences_title">डीबगिंग</string>
+    <string name="termux_debugging_preferences_summary">डीबगिंग के लिए प्राथमिकताएं</string>
+
+    <!-- Logging Category -->
+    <string name="termux_logging_header">लॉगिंग</string>
+
+    <!-- Log Level -->
+    <string name="termux_log_level_title">लॉग स्तर</string>
+
+    <!-- Terminal View Key Logging -->
+    <string name="termux_terminal_view_key_logging_enabled_title">टर्मिनल व्यू की लॉगिंग</string>
+    <string name="termux_terminal_view_key_logging_enabled_off">टर्मिनल व्यू कुंजियों के लिए लॉग प्रविष्टियां नहीं होंगी। (डिफ़ॉल्ट)</string>
+    <string name="termux_terminal_view_key_logging_enabled_on">लॉगकैट लॉग में टर्मिनल व्यू कुंजियों के लिए प्रविष्टियां होंगी।
+                    ये बहुत विस्तृत हैं और सामान्य परिस्थितियों में इन्हें अक्षम कर देना चाहिए अन्यथा प्रदर्शन समस्याएं हो सकती हैं।</string>
+
+    <!-- Plugin Error Notifications -->
+    <string name="termux_plugin_error_notifications_enabled_title">प्लगइन त्रुटि सूचनाएं</string>
+    <string name="termux_plugin_error_notifications_enabled_off">प्लगइन त्रुटियों के लिए फ्लैश और सूचनाएं अक्षम करें।</string>
+    <string name="termux_plugin_error_notifications_enabled_on">प्लगइन त्रुटियों के लिए फ्लैश और सूचनाएं दिखाएं। (डिफ़ॉल्ट)</string>
+
+    <!-- Crash Report Notifications -->
+    <string name="termux_crash_report_notifications_enabled_title">क्रैश रिपोर्ट सूचनाएं</string>
+    <string name="termux_crash_report_notifications_enabled_off">क्रैश रिपोर्ट के लिए सूचनाएं अक्षम करें।</string>
+    <string name="termux_crash_report_notifications_enabled_on">क्रैश रिपोर्ट के लिए सूचनाएं दिखाएं। (डिफ़ॉल्ट)</string>
+
+
+    <!-- Terminal IO Preferences -->
+    <string name="termux_terminal_io_preferences_title">टर्मिनल I/O</string>
+    <string name="termux_terminal_io_preferences_summary">टर्मिनल I/O के लिए प्राथमिकताएं</string>
+
+    <!-- Keyboard Category -->
+    <string name="termux_keyboard_header">कीबोर्ड</string>
+
+    <!-- Soft Keyboard -->
+    <string name="termux_soft_keyboard_enabled_title">सॉफ्ट कीबोर्ड सक्षम</string>
+    <string name="termux_soft_keyboard_enabled_off">सॉफ्ट कीबोर्ड अक्षम होगा।</string>
+    <string name="termux_soft_keyboard_enabled_on">सॉफ्ट कीबोर्ड सक्षम होगा। (डिफ़ॉल्ट)</string>
+
+    <!-- Soft Keyboard Only If No Hardware-->
+    <string name="termux_soft_keyboard_enabled_only_if_no_hardware_title">सॉफ्ट कीबोर्ड केवल यदि हार्डवेयर नहीं है</string>
+    <string name="termux_soft_keyboard_enabled_only_if_no_hardware_off">सॉफ्ट कीबोर्ड सक्षम होगा भले ही हार्डवेयर कीबोर्ड जुड़ा हो। (डिफ़ॉल्ट)</string>
+    <string name="termux_soft_keyboard_enabled_only_if_no_hardware_on">सॉफ्ट कीबोर्ड केवल तब सक्षम होगा जब कोई हार्डवेयर कीबोर्ड जुड़ा नहीं है।</string>
+
+
+    <!-- Terminal View Preferences -->
+    <string name="termux_terminal_view_preferences_title">टर्मिनल व्यू</string>
+    <string name="termux_terminal_view_preferences_summary">टर्मिनल व्यू के लिए प्राथमिकताएं</string>
+
+    <!-- View Category -->
+    <string name="termux_terminal_view_view_header">दृश्य</string>
+
+    <!-- Terminal View Margin Adjustment -->
+    <string name="termux_terminal_view_terminal_margin_adjustment_title">टर्मिनल मार्जिन समायोजन</string>
+    <string name="termux_terminal_view_terminal_margin_adjustment_off">टर्मिनल मार्जिन समायोजन अक्षम होगा।</string>
+    <string name="termux_terminal_view_terminal_margin_adjustment_on">टर्मिनल मार्जिन समायोजन सक्षम होगा।
+                    इसे सक्षम किया जाना चाहिए यदि सॉफ्ट कीबोर्ड एक्स्ट्रा कुंजियों/टर्मिनल व्यू के हिस्से को ढकता है।
+                    यदि यह आपके डिवाइस पर स्क्रीन फ्लिकरिंग का कारण बनता है, तो इसे अक्षम करें। (डिफ़ॉल्ट)</string>
+
+
+    <!-- Termux:API App Preferences -->
+    <string name="termux_api_preferences_title">&TERMUX_API_APP_NAME; टर्मक्स एपीआई प्राथमिकताएं</string>
+    <string name="termux_api_preferences_summary">&TERMUX_API_APP_NAME; ऐप के लिए प्राथमिकताएं</string>
+
+
+    <!-- Termux:Float App Preferences -->
+    <string name="termux_float_preferences_title">&TERMUX_FLOAT_APP_NAME; टर्मक्स फ्लोट प्राथमिकताएं</string>
+    <string name="termux_float_preferences_summary">&TERMUX_FLOAT_APP_NAME; ऐप के लिए प्राथमिकताएं</string>
+
+
+    <!-- Termux:Tasker App Preferences -->
+    <string name="termux_tasker_preferences_title">&TERMUX_TASKER_APP_NAME; टर्मक्स टास्कर प्राथमिकताएं</string>
+    <string name="termux_tasker_preferences_summary">&TERMUX_TASKER_APP_NAME; ऐप के लिए प्राथमिकताएं</string>
+
+
+    <!-- Termux:Widget App Preferences -->
+    <string name="termux_widget_preferences_title">&TERMUX_WIDGET_APP_NAME; टर्मक्स विजेट प्राथमिकताएं</string>
+    <string name="termux_widget_preferences_summary">&TERMUX_WIDGET_APP_NAME; टर्मक्स विजेट प्राथमिकताएं सारांश</string>
+
+
+    <!-- About Preference -->
+    <string name="about_preference_title">के बारे में</string>
+
+    <!-- Donate Preference -->
+    <string name="donate_preference_title">दान करें</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">हैलो खाली फ्रैगमेंट</string>
+    <string name="file_cpy_success">फ़ाइल कॉपी हो गई है</string>
+    <string name="file_cpy_override">फ़ाइल ओवरराइट हो गई है</string>
+    <string name="file_cpy_fail">फ़ाइल को निर्दिष्ट पथ पर लिखा नहीं जा सका</string>
+    <string name="exit_toast_text">ऐप से बाहर निकलने के लिए फिर से दबाएं</string>
+    <string name="no_such_file">फ़ाइल नहीं मिली</string>
+    <string name="not_executable">निष्पादन योग्य नहीं है</string>
+    <string name="select_command_first">एक स्टार्टअप फ़ाइल चुनें</string>
+    <string name="apply_display_over_other_app_permission">पहले \"अन्य ऐप्स के ऊपर प्रदर्शित करें\" अनुमति लागू करें</string>
+    <string name="open_terminal">टर्मिनल खोलें</string>
+    <string name="terminate_current_process">वर्तमान चल रही प्रक्रिया को समाप्त करें</string>
+    <string name="unlock_layout">स्क्रीन स्लाइडर अनलॉक करें</string>
+    <string name="raise_termux_app">टर्मक्स ऐप उठाएं</string>
+    <string name="add_menu_item">फ्लोट बॉल मेनू में कुछ आइटम जोड़ें</string>
+    <string name="hide_terminal">टर्मिनल छिपाएं</string>
+    <string name="set_dinput">dinput</string>
+    <string name="set_xinput">xinput</string>
+    <string name="select_gamepad_input_mode">गेमपैड के लिए नियंत्रक प्रकार चुनें</string>
+    <string name="ready_set_mobox_env">XoDos सिस्टम स्थापित करें, इसमें कुछ समय लगेगा, कृपया नियंत्रण प्रकार चुनने के बाद प्रतीक्षा करें जब तक कि ऐप स्वचालित रूप से बंद न हो जाए। यदि यह 5 मिनट से अधिक समय तक खुला रहता है, तो इसे मैन्युअल रूप से बंद करें और फिर टर्मिनल में त्रुटि पढ़ें या डाउनलोड फ़ोल्डर में त्रुटि लॉग से। स्थापना अनुमति मांगेगी, कृपया इसे अनुमति दें और प्रतीक्षा करें और एक कप कॉफी पीएं,,.by XOD M.aleiwi</string>
+    <string name="yes">हां</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="executable_file">निष्पादन योग्य फ़ाइल</string>
+    <string name="remove_shortcut">क्या इस शॉर्टकट को हटाना चाहते हैं?</string>
+    <string name="remove">हटाएं</string>
+    <string name="invalid_config">अमान्य कॉन्फ़िगरेशन</string>
+    <string name="toolbox_button_text2">शुरू</string>
+    <string name="toolbox_ai">AI</string>
+<string name="toolbox_xodos">Xodos</string>
+<string name="toolbox_proot">Proot</string>
+<string name="toolbox_kali">Kali</string>
+<string name="toolbox_switch">यूज़र बदलें</string>
+<string name="toolbox_settings">सेटिंग्स</string>
+<string name="toolbox_wine_glibc">Wine-Glibc</string>
+<string name="toolbox_wine_bionic">Wine-Bionic</string>
+<string name="toolbox_xbox">Xbox</string>
+<string name="toolbox_backup">बैकअप</string>
+<string name="toolbox_restore">इंस्टॉल/पुनर्स्थापित </string>
+<string name="toolbox_update">Update</string>
+
+<string name="choose_wine_env">वाइन वातावरण चुनें</string>
+<string name="wine_glibc">वाइन ग्लिबक</string>
+<string name="wine_bionic">वाइन बायोनिक</string>
+<string name="wine_glibc_missing">कृपया पहले वाइन ग्लिबक इंस्टॉल करें! ⚠️</string>
+<string name="wine_bionic_missing">कृपया पहले वाइन बायोनिक इंस्टॉल करें! ⚠️</string>
+<string name="toolbox_wizard">त्वरित सेटिंग्स</string>
+<string-array name="tutorial_steps">
+    <item>XoDos🖥️: Android के लिए तेज़ नेटिव Linux डेस्कटॉप</item>
+    <item>Proot🐧: रूट एक्सेस के साथ पूर्ण Linux चलाएँ</item>
+    <item>Kali🐉Linux: 100+ सुरक्षा उपकरणों के साथ परीक्षण टूलकिट</item>
+    <item>Wine🍷Glibc: अधिकांश Android डिवाइसों के लिए Windows इम्युलेशन (Snapdragon नहीं है तो VirGl उपयोग करें)</item>
+    <item>Wine🍷Bionic: नेटिव ड्राइवर रैपर के साथ Windows इम्युलेशन (Snapdragon नहीं है तो wrapper उपयोग करें)</item>
+    <item>Wine🍷 प्रीफिक्स 🗑️ हटाएं: यहां आप विंडोज सिस्टम समस्याओं को ठीक करने और ताज़ा Wine स्थापित करने के लिए Wine कंटेनर या इंस्टॉल किए गए प्रीफिक्स को हटा सकते हैं</item>
+     <item>फ़ाइल प्रबंधक📁: फ़ाइलों को नेविगेट और प्रबंधित करें, निकालें, इंस्टॉल करें, पुनर्स्थापित करें और अधिक</item>
+<item>Termux:widgets📃: स्क्रिप्ट/ऐप्स को आसान और तेजी से चलाने के लिए सीधे Android होम पर शॉर्टकट बनाएं</item>
+
+
+            <item>Termux:widgets: make shortcuts directly to android launcher to make running scripts easier</item>
+    <item>सेटिंग्स⚙️: Wine/DXVK/Box और ड्राइवर कॉन्फ़िगर करें</item>
+    <item>AI🤖चैट: स्थानीय AI DeepSeek, Llama आदि के साथ</item>
+    <item>पुनर्स्थापित♻️: XoDos अपडेट और अन्य सिस्टम इंस्टॉल करें</item>
+    <item>बैकअप📥: पूरी प्रणाली का स्नैपशॉट लें</item>
+    <item>त्वरित सेटिंग्स🪄: Wine/Windows को नए यूज़र्स के लिए सेट करें</item>
+    <item>शॉर्टकट🎮: Wine/विंडोज़ ऐप्स और गेम्स को कॉन्फ़िगर करने और सीधे खोलने में मदद करता है</item>
+    <item>स्विच करें👥: उपयोगकर्ता कंटेनरों के बीच टॉगल करें</item>
+    <item>बटन जोड़ें➕: स्क्रिप्ट/एप्स/python के लिए शॉर्टकट बनाएं</item>
+  <item>अपडेट⏫: डेटा खोए बिना या सिस्टम को दोबारा इंस्टॉल किए बिना नए वर्ज़न से अपडेट इंस्टॉल करें, त्रुटियों को ठीक करने में मदद करता है</item>
+    <item>डिलीट❌वाइन🍷: ऐप से वाइन/विंडोज़ को पूरी तरह हटाना⚠️ज्यादा स्टोरेज के लिए</item>
+  </string-array>
+
+  <string name="next">अगला</string>
+  <string name="finish_tutorial">समाप्त</string>
+  <string name="modern_android_title">⚠️मॉडर्न एंड्रॉइड डिटेक्टेड</string>
+  <string name="cpu_title">सीपीयू प्रकार</string>
+  <string name="wine_title">वाइन🍷 प्रकार</string>
+  <string name="dxvk_title">DirectX रैपर चुनें</string>
+  <string name="driver_title">ड्राइवर चुनें</string>
+  <string name="cores_title">सीपीयू कोर आवंटन</string>
+  <string name="wizard_complete_title">विज़ार्ड😁👌पूरा✅</string>
+  <string name="error_title">त्रुटि</string>
+  <string name="modern_android_message">⚠️आपका सिस्टम एंड्रॉइड 11 या उससे ऊपर है\n\nऐप बंद होने से रोकने के लिए, कृपया डिसेबल🛑करें फैंटम प्रोसेस किलर:\n\n%s</string>
+  <string name="cpu_message">आपका सीपीयू क्या है?</string>
+  <string name="wine_message">वाइन🍷 वर्ज़न चुनें:</string>
+  <string name="error_no_dxvk">❌%s में कोई DXVK फाइल्स नहीं</string>
+  <string name="error_no_driver">❌%s में कोई ड्राइवर फाइल्स नहीं</string>
+  <string name="wizard_complete_message">♻️xodwine.cfg सहेजा गया:\n%s\n\nअभी विंडोज़ चलाएं✅</string>
+  <string name="error_save_config">⚠️कॉन्फ़िग सेव करने में विफल:\n%s</string>
+  <string name="ok">ठीक</string>
+  <string name="snapdragon">स्नैपड्रैगन</string>
+  <string name="other">अन्य</string>
+  <string name="glibc">🍷glibc</string>
+  <string name="bionic">🍷bionic</string>
+  
+  <string-array name="core_options">
+    <item>1 कोर</item>
+    <item>2 कोर</item>
+    <item>3 कोर</item>
+    <item>4 कोर</item>
+    <item>5 कोर</item>
+    <item>6 कोर</item>
+    <item>7 कोर</item>
+    <item>8 कोर</item>
+  </string-array>
+
+  <string name="clean_wine_title">डिलीट करने के लिए वाइन चुनें</string>
+  <string name="clean_wine_warning">चेतावनी ⚠️ यह वाइन और उसकी फाइल्स को ऐप से हमेशा के लिए हटा❌देगा⚠️स्टोरेज स्पेस फ्री करेगा। जारी रखें?</string>
+  <string name="delete_glibc">🗑️ग्लिबक डिलीट❌</string>
+  <string name="delete_bionic">🗑️बायोनिक डिलीट❌</string>
+  <string name="cleanup_completed">सफाई पूरी✅</string>
+  <string name="update_confirmation_title">सिस्टम अपडेट/इंस्टॉलेशन</string>
+  <string name="update_confirmation_message">सिस्टम अब अपडेट होगा। अगर XoDos इंस्टॉल नहीं है, तो इंस्टॉल हो जाएगा। क्या आप सुनिश्चित हैं?</string>
+  <string name="button_proceed">आगे बढ़ें</string>
+  <string name="install_xodos_title">XoDos इंस्टॉल/अपडेट कर रहा है</string>
+  <string name="install_preparing">तैयार कर रहे हैं…</string>
+  <string name="install_progress_message">इंस्टॉल हो रहा है…%d%%</string>
+  <string name="install_complete">✅ इंस्टॉलेशन पूरा!</string>
+  <string name="install_error">इंस्टॉलेशन त्रुटि</string>
+  <string name="install_failed">XoDos इंस्टॉल करने में विफल: %s</string>
+  <string name="launch_xodos_command">/data/data/com.termux/files/usr/bin/xodos\n</string>
+  <string name="cleanup_error">त्रुटि: %s</string>
+  <string name="install_copying">सिस्टम फाइल्स कॉपी कर रहा है…</string>
+  <string name="install_extracting">सिस्टम अपडेट कर रहा है…</string>
+  <string name="install_finalizing">इंस्टॉलेशन पूरा कर रहा है…</string>
+  <string name="stop_desktop_title">बाहर निकलें और 🛑 Wine और डेस्कटॉप रोकें?</string>
+  
+  <string name="toolbox_shortcuts">शॉर्टकट 🎮</string>
+<string name="desktop_shortcuts">डेस्कटॉप शॉर्टकट</string>
+<string name="close">बंद करें</string>
+<string name="refresh">रिफ्रेश करें</string>
+<string name="no_shortcuts_found">कोई शॉर्टकट नहीं मिला</string>
+<string name="launch">खोलें▶️</string>
+<string name="launch_app_title">%1$s लॉन्च करें</string>
+<string name="launch_confirmation_message">%1$s के साथ लॉन्च करें?\n\nआप XoDos सेटिंग्स में वाइन प्रकार बदल सकते हैं।</string>
+<string name="launching_app">%1$s लॉन्च हो रहा है</string>
+<string name="launch_success">%1$s लॉन्च हो गया</string>
+<string name="launch_failed">%1$s लॉन्च करने में विफल</string>
+<string name="launch_error">लॉन्च त्रुटि</string>
+<string name="launch_error_detailed">%1$s लॉन्च करने में विफल\n\nएक्सेप्शन: %2$s\n\nसंदेश: %3$s</string>
+<string name="view_logs">लॉग देखें</string>
+<string name="check_logcat">विस्तृत लॉग के लिए logcat जांचें</string>
+<string name="delete_shortcut">शॉर्टकट हटाएं</string>
+<string name="delete_confirmation">क्या आप वाकई %1$s हटाना चाहते हैं?</string>
+<string name="deleted">हटा दिया गया</string>
+<string name="delete_failed">हटाने में विफल</string>
+<string name="wine_type_glibc">Glibc वाइन</string>
+<string name="wine_type_bionic">Bionic वाइन</string>
+<string name="error_reading_file">%1$s पढ़ने में त्रुटि</string>
+<string name="failed_to_open_exe">⁉️ %1$s.exe खोलने में विफल\nइसे डेस्कटॉप मोड के अंदर खोलने का प्रयास करें</string>
+<string name="settings">सेटिंग्स⚙️</string>
+<string name="app_settings_title">%s के लिए सेटिंग्स</string>
+<string name="save">सेव💾</string>
+<string name="settings_saved">सेटिंग्स सेव हो गईं</string>
+<string name="reset_settings">सेटिंग्स रीसेट करें</string>
+<string name="applying_settings">सेटिंग्स लागू हो रही हैं...</string>
+<string name="xodos_wizard_title">XoDos वाइन सेटिंग्स</string>
+<string name="phantom_killer_warning_title">🚫 फैंटम प्रोसेस किलर अक्षम करें</string>
+<string name="phantom_killer_warning_message">⚠️ Android 11+ बैकग्राउंड प्रक्रियाओं को समाप्त कर सकता है।\n\nनीचे दिए गए गाइड का पालन करके लिंक्स में से किसी एक का उपयोग करके फैंटम प्रोसेस किलर अक्षम करें।</string>
+<string name="github_button">GitHub</string>
+<string name="telegram_button">Telegram</string>
+<string name="youtube_button">YouTube🖥️</string>
+<string name="browser_open_failed">ब्राउज़र खोलने में विफल: %s</string>
+<string name="restart_required_title">रिस्टार्ट आवश्यक</string>
+<string name="restart_required_message">⚠️ड्राइवर बदलने के लिए सर्वर और वाइन रिस्टार्ट करने की आवश्यकता है। जारी रखें?</string>
+<string name="ok_button">ठीक</string>
+<string name="cancel_button">रद्द करें</string>
+<string name="wine_processes_stopped">वाइन प्रक्रियाएं रुक गईं</string>
+<string name="error_saving_config">कॉन्फ़िग सेव करने में त्रुटि: %s</string>
+<string name="error_reading_wine_config">वाइन कॉन्फ़िग पढ़ने में त्रुटि: %s</string>
+<string name="file_manager_title">📂 फ़ाइल मैनेजर</string>
+<string name="back">⬅ पीछे</string>
+<string name="forward">➡ आगे</string>
+<string name="home">🏠 होम</string>
+<string name="paste">📋 पेस्ट</string>
+<string name="help">❓ मदद</string>
+<string name="copied">कॉपी हो गया</string>
+<string name="no_file_to_paste">पेस्ट करने के लिए कोई फ़ाइल नहीं</string>
+<string name="source_file_no_longer_exists">स्रोत फ़ाइल अब मौजूद नहीं है</string>
+<string name="failed_to_copy_file">फ़ाइल कॉपी करने में विफल</string>
+<string name="paste_failed">पेस्ट विफल</string>
+<string name="conversion_complete">कनवर्जन सफल</string>
+<string name="repair_xbox_iso">Xbox ISO रिपेयर करें</string>
+<string name="convert_to_standard_iso">स्टैंडर्ड ISO में कन्वर्ट करें</string>
+<string name="converted_to_xbox_iso">Xbox ISO में कन्वर्ट हो गया</string>
+<string name="list_files_xdvdfs">फ़ाइल्स लिस्ट करें (xdvdfs ls)</string>
+<string name="tree_view_xdvdfs">ट्री व्यू (xdvdfs tree)</string>
+<string name="md5_checksums_xdvdfs">MD5 चेकसम (xdvdfs md5)</string>
+<string name="image_info_xdvdfs">इमेज इन्फो (xdvdfs info)</string>
+<string name="extract_file_xdvdfs">फ़ाइल एक्सट्रैक्ट करें (xdvdfs copy-out)</string>
+<string name="unpack_image_xdvdfs">इमेज अनपैक करें (xdvdfs unpack)</string>
+<string name="compute_checksum_xdvdfs">चेकसम कंप्यूट करें (xdvdfs checksum)</string>
+<string name="conversion_error">कनवर्जन त्रुटि</string>
+<string name="repaired_xbox_iso">Xbox ISO रिपेयर हो गया</string>
+<string name="repair_failed">रिपेयर विफल</string>
+<string name="repair_error">रिपेयर त्रुटि</string>
+<string name="converted_to_standard_iso">स्टैंडर्ड ISO में कन्वर्ट हो गया</string>
+<string name="conversion_failed">कनवर्जन विफल</string>
+<string name="folder">फ़ोल्डर</string>
+<string name="selected">चयनित</string>
+<string name="cannot_open_folder">फ़ोल्डर नहीं खोल सकते</string>
+<string name="cannot_read_folder">फ़ोल्डर नहीं पढ़ सकते</string>
+<string name="access_denied">एक्सेस अस्वीकृत</string>
+<string name="can_only_run_from_termux">केवल Termux एक्टिविटी से चलाया जा सकता है</string>
+<string name="create_shortcut">📋 शॉर्टकट बनाएं</string>
+<string name="shortcut_created">शॉर्टकट बन गया</string>
+<string name="failed_to_create_shortcut">शॉर्टकट बनाने में विफल</string>
+<string name="list_contents">📋 कंटेंट्स लिस्ट करें (7z)</string>
+<string name="extract_to_new_folder">📦 नए फ़ोल्डर में एक्सट्रैक्ट करें (7z)</string>
+<string name="open_with_xbox">Xbox के साथ खोलें</string>
+<string name="convert_to_xbox_iso">🔄 Xbox ISO में कन्वर्ट करें</string>
+<string name="open_with_ps1">PS1 के साथ खोलें</string>
+<string name="restore_to_xodos">⚙️ XoDos में रिस्टोर करें</string>
+<string name="running_with_x11">X11 के साथ चल रहा है</string>
+<string name="opening_with_xbox">Xbox के साथ खुल रहा है</string>
+<string name="opening_with_ps1">PS1 के साथ खुल रहा है</string>
+<string name="listing_contents">कंटेंट्स लिस्ट हो रही हैं</string>
+<string name="extracting_to">एक्सट्रैक्ट हो रहा है</string>
+<string name="converting_to_xbox_iso">Xbox ISO में कन्वर्ट हो रहा है</string>
+<string name="converting_to_xbox_iso_format">Xbox ISO फॉर्मेट में कन्वर्ट हो रहा है</string>
+<string name="restoring_system_archive">सिस्टम आर्काइव रिस्टोर हो रहा है</string>
+<string name="supported_file_types">📋 सपोर्टेड फ़ाइल टाइप्स</string>
+<string name="help_message">सपोर्टेड फ़ाइल्स:\n\n• ISO/XISO फ़ाइल्स:\n  - 7z के साथ कंटेंट्स लिस्ट करें\n  - कंटेंट्स नए फ़ोल्डर में एक्सट्रैक्ट करें\n  - Xbox एमुलेटर के साथ खोलें\n  - Xbox ISO फॉर्मेट में कन्वर्ट करें\n\n• CUE/BIN फ़ाइल्स (PS1):\n  - 7z के साथ कंटेंट्स लिस्ट करें\n  - कंटेंट्स नए फ़ोल्डर में एक्सट्रैक्ट करें\n  - PS1 एमुलेटर के साथ खोलें\n\n• आर्काइव फ़ाइल्स (.7z, .rar, .zip, .tar, .gz):\n  - 7z के साथ कंटेंट्स लिस्ट करें\n  - कंटेंट्स नए फ़ोल्डर में एक्सट्रैक्ट करें\n\n• EXE फ़ाइल्स:\n  - वाइन विंडोज एमुलेटर के साथ चलाएं\n  - डेस्कटॉप शॉर्टकट बनाएं\n\n• TAR.XZ/TAR.GZ फ़ाइल्स:\n  - सिस्टम आर्काइव्स को XoDos में रिस्टोर/इंस्टॉल करें\n\n• कॉपी/पेस्ट:\n  - विकल्पों के लिए किसी भी फ़ाइल/फ़ोल्डर को लॉन्ग प्रेस करें\n  - कॉपी चुनें\n  - करंट फ़ोल्डर में पेस्ट करने के लिए पेस्ट बटन का उपयोग करें</string>
+<string name="install">इंस्टॉल</string>
+<string name="install_with_downgrade">डाउनग्रेड के साथ इंस्टॉल</string>
+<string name="execute_in_terminal">टर्मिनल में एक्जीक्यूट करें</string>
+<string name="select_mode">मोड चुनें</string>
+<string name="no_files_selected">कोई फ़ाइलें चयनित नहीं</string>
+<string name="selected_files">इस फ़ाइल प्रकार के लिए कोई क्रिया उपलब्ध नहीं है: %d</string>
+<string name="toolbox_fm">फ़ाइल प्रबंधक</string>
+<string name="pack_selected">चयनित फ़ाइलें पैक करें</string>
+<string name="clear_selection">चयन साफ करें</string>
+<string name="deb_package">DEB पैकेज: %s</string>
+<string name="installation_method">इंस्टॉलेशन मेथड</string>
+<string name="script_file">स्क्रिप्ट फ़ाइल: %s</string>
+<string name="audio_file">ऑडियो फ़ाइल: %s</string>
+<string name="playing_audio">ऑडियो चल रहा है: %s</string>
+<string name="executing_script">स्क्रिप्ट एक्जीक्यूट हो रही है: %s</string>
+<string name="installing_package">पैकेज इंस्टॉल हो रहा है: %s</string>
+<string name="changing_permissions">परमिशन बदल रहा है</string>
+<string name="permissions_changed_count">%d आइटम्स के लिए परमिशन बदल गई</string>
+<string name="failed_change_permissions">परमिशन बदलने में विफल</string>
+<string name="packing_directory">फ़ोल्डर %s में पैक हो रहा है</string>
+<string name="select_directory_pack">पैक करने के लिए फ़ोल्डर चुनें</string>
+<string name="file_types">फ़ाइल टाइप्स</string>
+<string name="deb_files">DEB फ़ाइल्स</string>
+<string name="script_files">स्क्रिप्ट फ़ाइल्स</string>
+<string name="audio_files">ऑडियो फ़ाइल्स</string>
+<string name="document_files">डॉक्यूमेंट फ़ाइल्स</string>
+<string name="spreadsheet_files">स्प्रेडशीट फ़ाइल्स</string>
+<string name="presentation_files">प्रेजेंटेशन फ़ाइल्स</string>
+<string name="database_files">डेटाबेस फ़ाइल्स</string>
+<string name="font_files">फ़ॉन्ट फ़ाइल्स</string>
+<string name="web_files">वेब फ़ाइल्स</string>
+<string name="programming_files">प्रोग्रामिंग फ़ाइल्स</string>
+<string name="install_in_proot">PRoot में इंस्टॉल 🐧</string>
+<string name="install_normally">नॉर्मली नेटिव इंस्टॉल</string>
+<string name="change_permissions">एक्जीक्यूट परमिशन बदलें/फिक्स करें</string>
+<string name="open_with_mpv">MPV प्लेयर के साथ खोलें</string>
+<string name="no_proot_distro">कोई PRoot डिस्ट्रो नहीं मिला। कृपया पहले xodos Proot इंस्टॉल करें।</string>
+<string name="installing_in_proot">PRoot डिस्ट्रो में इंस्टॉल हो रहा है: %s</string>
+<string name="select_mode_on">🎯 सिलेक्शन मोड ON: फ़ाइलों को चयनित करने के लिए लॉन्ग प्रेस करें</string>
+<string name="select_mode_off">📁 सिलेक्शन मोड</string>
+<string name="copy_selected">चयनित कॉपी करें</string>
+<string name="list_files">फ़ाइल्स लिस्ट करें</string>
+<string name="tree_view">ट्री व्यू</string>
+<string name="image_info">इमेज इन्फो</string>
+<string name="unpack_image">इमेज अनपैक करें</string>
+<string name="extract_to_folder">फ़ोल्डर में एक्सट्रैक्ट करें</string>
+<string name="pack_with_xdvdfs">xdvdfs के साथ पैक करें</string>
+<string name="pack_folder">फ़ोल्डर पैक करें</string>
+<string name="pack_iso">ISO पैक करें</string>
+<string name="copy">कॉपी</string>
+<string name="run_in_terminal">टर्मिनल में चलाएं</string>
+<string name="permissions_changed">परमिशन एक्जीक्यूटेबल में बदल गई</string>
+<string name="delete">हटाएं</string>
+
+
+<string name="toolbox_wine">प्रीफिक्स हटाएं</string>
+<string name="toolbox_clean_wine">सफाई</string>
+<string name="confirm_delete">हटाने की पुष्टि करें</string>
+<string name="delete_wine_prefix_warning">क्या आप वाकई Wine प्रीफिक्स हटाना चाहते हैं? इसे पूर्ववत नहीं किया जा सकता।</string>
+<string name="wine_prefix_deleted">Wine प्रीफिक्स सफलतापूर्वक हटा दिया गया ✅</string>
+<string name="error_no_wineprefix_in_conf">wine_path.conf में WINEPREFIX नहीं मिला ⚠️</string>
+
+</resources>

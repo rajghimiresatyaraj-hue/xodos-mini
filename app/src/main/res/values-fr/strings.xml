@@ -1,0 +1,487 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!DOCTYPE resources [<!ENTITY TERMUX_PACKAGE_NAME "com.termux"><!ENTITY TERMUX_APP_NAME "XoDos"><!ENTITY TERMUX_API_APP_NAME "Termux:API"><!ENTITY TERMUX_BOOT_APP_NAME "Termux:Boot"><!ENTITY TERMUX_FLOAT_APP_NAME "Termux:Float"><!ENTITY TERMUX_STYLING_APP_NAME "Termux:Styling"><!ENTITY TERMUX_TASKER_APP_NAME "Termux:Tasker"><!ENTITY TERMUX_WIDGET_APP_NAME "Termux:Widget">]>
+<resources>
+    <!-- Application Basics -->
+    <string name="application_name">&TERMUX_APP_NAME;</string>
+    <string name="shared_user_label">Utilisateur &TERMUX_APP_NAME;</string>
+
+    <!-- Permissions -->
+    <string name="permission_run_command_label">Exécuter des commandes dans l\'environnement &TERMUX_APP_NAME;</string>
+    <string name="permission_run_command_description">Permet à &TERMUX_APP_NAME; d\'exécuter des commandes arbitraires et d\'accéder aux fichiers</string>
+
+    <!-- Bootstrap Messages -->
+    <string name="bootstrap_error_body">&TERMUX_APP_NAME; n\'a pas pu installer les paquets bootstrap.</string>
+    <string name="bootstrap_error_abort">Abandonner</string>
+    <string name="bootstrap_error_try_again">Réessayer</string>
+    <string name="bootstrap_error_not_primary_user_message">&TERMUX_APP_NAME; ne peut fonctionner qu\'en tant qu\'utilisateur principal. Les binaires bootstrap compilés ont un chemin $PREFIX figé et ne peuvent être installés ailleurs qu\'à :%1$s.</string>
+    <string name="bootstrap_error_installed_on_portable_sd">&TERMUX_APP_NAME; ne peut être installé sur une carte SD externe/amovible. Les binaires bootstrap doivent être installés à :%1$s.</string>
+
+    <!-- Terminal Interface -->
+    <string name="action_new_session">Nouvelle session</string>
+    <string name="action_new_session_failsafe">Mode sans échec</string>
+    <string name="title_max_terminals_reached">Nombre maximal de terminaux atteint</string>
+    <string name="msg_max_terminals_reached">Fermez les sessions existantes avant d\'en créer de nouvelles.</string>
+
+    <string name="title_rename_session">Nommer la session</string>
+    <string name="action_rename_session_confirm">Confirmer</string>
+    <string name="title_create_named_session">Nouvelle session nommée</string>
+    <string name="action_create_named_session_confirm">Créer</string>
+
+    <string name="action_toggle_soft_keyboard">Clavier</string>
+    <string name="action_toggle_tool_box">Boîte à outils</string>
+
+    <string name="msg_enabling_terminal_toolbar">Activation de la barre d\'outils</string>
+    <string name="msg_disabling_terminal_toolbar">Désactivation de la barre d\'outils</string>
+
+    <!-- Terminal Popup -->
+    <string name="action_select_url">Sélectionner URL</string>
+    <string name="title_select_url_dialog">Cliquez pour copier ou appuyez longuement pour ouvrir</string>
+    <string name="title_select_url_none_found">Aucune URL trouvée</string>
+    <string name="msg_select_url_copied_to_clipboard">URL copiée dans le presse-papiers</string>
+
+    <string name="action_share_transcript">Partager l\'historique</string>
+    <string name="title_share_transcript">Historique du terminal</string>
+    <string name="title_share_transcript_with">Envoyer l\'historique à :</string>
+
+    <string name="action_share_selected_text">Partager le texte sélectionné</string>
+    <string name="title_share_selected_text">Texte du terminal</string>
+    <string name="title_share_selected_text_with">Envoyer le texte à :</string>
+
+    <string name="action_autofill_password">Remplissage automatique</string>
+    <string name="action_reset_terminal">Réinitialiser</string>
+    <string name="msg_terminal_reset">Terminal réinitialisé</string>
+
+    <string name="action_kill_process">Terminer le processus (%d)</string>
+    <string name="title_confirm_kill_process">Confirmer la fin de session?</string>
+
+    <string name="action_style_terminal">Style</string>
+    <string name="action_toggle_keep_screen_on">Maintenir l\'écran allumé</string>
+    <string name="action_open_help">Aide</string>
+    <string name="action_open_settings">Paramètres</string>
+    <string name="action_recover_storage">Récupération</string>
+    <string name="action_backup_storage">Sauvegarde</string>
+
+    <string name="action_report_issue">Signaler un problème</string>
+    <string name="msg_generating_report">Génération du rapport</string>
+    <string name="msg_add_termux_debug_info">Ajouter les informations de débogage?</string>
+
+    <string name="error_styling_not_installed">L\'application &TERMUX_STYLING_APP_NAME; n\'est pas installée.</string>
+    <string name="action_styling_install">Installer</string>
+
+    <!-- Notifications -->
+    <string name="notification_action_exit">Quitter</string>
+    <string name="notification_action_wake_lock">Activer veille</string>
+    <string name="notification_action_wake_unlock">Désactiver veille</string>
+
+    <!-- Service Errors -->
+    <string name="error_display_over_other_apps_permission_not_granted_to_start_terminal">&TERMUX_APP_NAME; nécessite la permission \"Afficher au-dessus des autres apps\" pour démarrer des sessions en arrière-plan sur Android >= 10. Activez-la dans Paramètres → Apps → &TERMUX_APP_NAME; → Avancé</string>
+    <string name="error_termux_service_invalid_execution_command_runner">Exécuteur de commande invalide : `%1$s`</string>
+    <string name="error_termux_service_unsupported_execution_command_runner">Exécuteur non supporté : `%1$s`</string>
+    <string name="error_termux_service_unsupported_execution_command_shell_create_mode">Mode de création de shell non supporté : `%1$s`</string>
+    <string name="error_termux_service_execution_command_shell_name_unset">Nom du shell manquant pour le mode `%1$s`</string>
+
+    <!-- RunCommand Service -->
+    <string name="error_run_command_service_invalid_intent_action">Action d\'intent invalide : `%1$s`</string>
+    <string name="error_run_command_service_invalid_execution_command_runner">Exécuteur de commande invalide : `%1$s`</string>
+    <string name="error_run_command_service_mandatory_extra_missing">Paramètre obligatoire manquant : \"%1$s\"</string>
+    <string name="error_run_command_service_api_help">Visitez %1$s pour l\'utilisation de RUN_COMMAND.</string>
+
+    <!-- File Handling -->
+    <string name="title_file_received">Enregistrer dans ~/downloads/</string>
+    <string name="action_file_received_edit">Éditer</string>
+    <string name="action_file_received_open_directory">Ouvrir le dossier</string>
+
+    <!-- Miscellaneous Errors -->
+    <string name="error_termux_service_start_failed_general">Échec du démarrage du service. Voir logcat pour détails.</string>
+    <string name="error_termux_service_start_failed_bg">Démarrage en arrière-plan bloqué par Android.</string>
+
+    <!-- Settings -->
+    <string name="title_activity_termux_settings">Paramètres &TERMUX_APP_NAME;</string>
+    <string name="termux_preferences_title">Préférences &TERMUX_APP_NAME;</string>
+    <string name="termux_preferences_summary">Préférences de l\'application</string>
+
+    <!-- Debugging Section -->
+    <string name="termux_debugging_preferences_title">Débogage</string>
+    <string name="termux_debugging_preferences_summary">Paramètres de débogage</string>
+    <string name="termux_logging_header">Journalisation</string>
+    <string name="termux_log_level_title">Niveau de journalisation</string>
+    <string name="termux_terminal_view_key_logging_enabled_title">Journalisation des touches</string>
+    <string name="termux_terminal_view_key_logging_enabled_off">Désactive la journalisation des touches (par défaut)</string>
+    <string name="termux_terminal_view_key_logging_enabled_on">Active la journalisation verbose des touches</string>
+    <string name="termux_plugin_error_notifications_enabled_title">Notifications d\'erreur</string>
+    <string name="termux_plugin_error_notifications_enabled_off">Désactive les notifications d\'erreur</string>
+    <string name="termux_plugin_error_notifications_enabled_on">Active les notifications d\'erreur (par défaut)</string>
+    <string name="termux_crash_report_notifications_enabled_title">Rapports de plantage</string>
+    <string name="termux_crash_report_notifications_enabled_off">Désactive les rapports de plantage</string>
+    <string name="termux_crash_report_notifications_enabled_on">Active les rapports de plantage (par défaut)</string>
+
+    <!-- Terminal I/O -->
+    <string name="termux_terminal_io_preferences_title">Entrée/Sortie</string>
+    <string name="termux_terminal_io_preferences_summary">Paramètres E/S du terminal</string>
+    <string name="termux_keyboard_header">Clavier</string>
+    <string name="termux_soft_keyboard_enabled_title">Clavier logiciel</string>
+    <string name="termux_soft_keyboard_enabled_off">Désactive le clavier logiciel</string>
+    <string name="termux_soft_keyboard_enabled_on">Active le clavier logiciel (par défaut)</string>
+    <string name="termux_soft_keyboard_enabled_only_if_no_hardware_title">Clavier logiciel conditionnel</string>
+    <string name="termux_soft_keyboard_enabled_only_if_no_hardware_off">Toujours activé (par défaut)</string>
+    <string name="termux_soft_keyboard_enabled_only_if_no_hardware_on">Seulement sans clavier physique</string>
+
+    <!-- Terminal View -->
+    <string name="termux_terminal_view_preferences_title">Affichage terminal</string>
+    <string name="termux_terminal_view_preferences_summary">Paramètres d\'affichage</string>
+    <string name="termux_terminal_view_view_header">Affichage</string>
+    <string name="termux_terminal_view_terminal_margin_adjustment_title">Ajustement des marges</string>
+    <string name="termux_terminal_view_terminal_margin_adjustment_off">Désactive l\'ajustement des marges</string>
+    <string name="termux_terminal_view_terminal_margin_adjustment_on">Active l\'ajustement des marges (par défaut)</string>
+
+    <!-- Plugin Settings -->
+    <string name="termux_api_preferences_title">Préférences &TERMUX_API_APP_NAME;</string>
+    <string name="termux_api_preferences_summary">Paramètres de l\'API</string>
+    <string name="termux_float_preferences_title">Préférences &TERMUX_FLOAT_APP_NAME;</string>
+    <string name="termux_float_preferences_summary">Paramètres flottants</string>
+    <string name="termux_tasker_preferences_title">Préférences &TERMUX_TASKER_APP_NAME;</string>
+    <string name="termux_tasker_preferences_summary">Intégration Tasker</string>
+    <string name="termux_widget_preferences_title">Préférences &TERMUX_WIDGET_APP_NAME;</string>
+    <string name="termux_widget_preferences_summary">Paramètres du widget</string>
+
+    <!-- Miscellaneous -->
+    <string name="about_preference_title">À propos</string>
+    <string name="donate_preference_title">Donation</string>
+    <string name="hello_blank_fragment">Fragment vide</string>
+    <string name="file_cpy_success">Fichier copié</string>
+    <string name="file_cpy_override">Fichier écrasé</string>
+    <string name="file_cpy_fail">Échec de copie</string>
+    <string name="exit_toast_text">Appuyez à nouveau pour quitter</string>
+    <string name="no_such_file">Fichier introuvable</string>
+    <string name="not_executable">Non exécutable</string>
+    <string name="select_command_first">Sélectionnez un fichier de démarrage</string>
+    <string name="apply_display_over_other_app_permission">Autorisation requise</string>
+    <string name="open_terminal">Ouvrir terminal</string>
+    <string name="terminate_current_process">Arrêter le processus</string>
+    <string name="unlock_layout">Déverrouiller l\'interface</string>
+    <string name="raise_termux_app">Ouvrir &TERMUX_APP_NAME;</string>
+    <string name="add_menu_item">Ajouter au menu</string>
+    <string name="hide_terminal">Masquer terminal</string>
+    <string name="set_dinput">dinput</string>
+    <string name="set_xinput">xinput</string>
+    <string name="select_gamepad_input_mode">Type de manette</string>
+    <string name="ready_set_mobox_env">Installation de XoDos en cours... Cela peut prendre du temps. Ne fermez pas l\'app avant la fin. En cas de blocage >5min, consultez les logs. Des autorisations seront demandées - veuillez les accepter. Par XOD M.aleiwi</string>
+    <string name="yes">Oui</string>
+    <string name="cancel">Annuler</string>
+    <string name="executable_file">Fichier exécutable</string>
+    <string name="remove_shortcut">Supprimer ce raccourci?</string>
+    <string name="remove">Supprimer</string>
+    <string name="invalid_config">Configuration invalide</string>
+    <string name="bootstrap_initializing">Initialisation de l\'environnement...</string>
+    <string name="bootstrap_installer_title">Installation de Termux</string>
+    <string name="bootstrap_installer_body">Initialisation en cours...</string>
+    <string name="bootstrap_error_title">Erreur d\'installation</string>
+    <string name="storage_permission_title">Accès stockage requis</string>
+    <string name="storage_permission_message">Autorisations nécessaires pour l\'installation</string>
+    <string name="error_permission_denied">Permission refusée</string>
+    <string name="error_storage_permission_required">Accès au stockage requis</string>
+    <string name="action_grant">Autoriser</string>
+    <string name="action_exit">Quitter</string>
+    <string name="action_retry">Réessayer</string>
+    <string name="action_toggle_tool_box2">DÉMARRER</string>
+
+    <!-- Toolbox -->
+    <string name="toolbox_ai">IA</string>
+    <string name="toolbox_xodos">Xodos</string>
+    <string name="toolbox_proot">Proot</string>
+    <string name="toolbox_kali">Kali</string>
+    <string name="toolbox_help">Aide</string>
+    <string name="toolbox_switch">Changer utilisateur</string>
+    <string name="toolbox_settings">Paramètres</string>
+    <string name="toolbox_wine_glibc">Wine-Glibc</string>
+    <string name="toolbox_wine_bionic">Wine-Bionic</string>
+    <string name="toolbox_xbox">Xbox</string>
+    <string name="toolbox_backup">Sauvegarde</string>
+    <string name="toolbox_restore">Installer/Restaurer</string>
+<string name="toolbox_update">Mettre à jour</string>
+ 
+    <string name="choose_wine_env">Environnement Wine</string>
+    <string name="wine_glibc">Wine Glibc</string>
+    <string name="wine_bionic">Wine Bionic</string>
+    <string name="wine_glibc_missing">Installez Wine Glibc d\'abord!</string>
+    <string name="wine_bionic_missing">Installez Wine Bionic d\'abord!</string>
+    <string name="toolbox_wizard">Configuration rapide</string>
+
+    <!-- Tutorial -->
+   <!-- Fixed tutorial steps - all in French -->
+    <string-array name="tutorial_steps">
+        <item>XoDos🖥️ : Bureau Linux rapide pour Android</item>
+        <item>Proot🐧 : Distributions Linux complètes avec accès root</item>
+        <item>Kali🐉Linux : Suite de sécurité avec 100+ outils</item>
+        <item>Wine🍷Glibc : Émulation Windows (Snapdragon: VirGl)</item>
+        <item>Wine🍷Bionic : Émulation avec pilotes natifs</item>
+        <item>Supprimer 🗑️ le préfixe Wine🍷 : Ici vous pouvez supprimer le conteneur Wine ou le préfixe installé pour résoudre les problèmes du système Windows et installer Wine frais</item>
+        <item>Gestionnaire de fichiers📁: naviguer et gérer les fichiers, extraire, installer, restaurer et plus</item>
+        <item>Termux:widgets📃 : créez des raccourcis directement sur l\'accueil Android pour exécuter des scripts/applications plus facilement et rapidement</item>
+        <item>Paramètres⚙️ : Configurez Wine/DXVK/Box</item>
+        <item>IA🤖Chat : IA locale (DeepSeek, Llama)</item>
+        <item>Restaurer♻️ : Mises à jour XoDos/Kali</item>
+        <item>Sauvegarde📥 : Instantané système</item>
+        <item>Config rapide🪄 : Aide nouvelle installation</item>
+        <item>Raccourcis🎮: aide à configurer les applications et jeux Wine/Windows et à les ouvrir directement</item>
+        <item>Changer👥 : Conteneurs utilisateurs</item>
+        <item>Raccourci➕ : Créer raccourcis</item>
+        <item>Mettre à jour⏫: installer des mises à jour sans perdre des données ni réinstaller le système. Aide à corriger les erreurs</item>
+        <item>Supprimer❌Wine🍷: retirer Wine/Windows complètement de l\'app⚠️pour libérer de l\'espace</item>
+    </string-array>
+
+<string name="next">Suivant</string>
+    <string name="finish_tutorial">Terminer</string>
+
+  <string name="modern_android_title">⚠️Android moderno detectado</string>
+  <string name="cpu_title">Tipo de CPU</string>
+  <string name="wine_title">Tipo de Wine🍷</string>
+  <string name="dxvk_title">Seleccionar wrapper de DirectX</string>
+  <string name="driver_title">Seleccionar controlador</string>
+  <string name="cores_title">Asignación de núcleos de CPU</string>
+  <string name="wizard_complete_title">Asistente😁👌completado✅</string>
+  <string name="error_title">Error</string>
+  <string name="modern_android_message">⚠️Tu sistema es Android 11 o superior.\n\nPara evitar cierres, desactiva🛑Phantom Process Killer:\n\n%s</string>
+  <string name="cpu_message">¿Qué CPU tienes?</string>
+  <string name="wine_message">Elige versión de Wine🍷:</string>
+  <string name="error_no_dxvk">No❌hay archivos DXVK en %s</string>
+  <string name="error_no_driver">No❌hay controladores en %s</string>
+  <string name="wizard_complete_message">♻️xodwine.cfg guardado en:\n%s\n\nEjecutar Windows ahora✅.</string>
+  <string name="error_save_config">⚠️Error al guardar configuración:\n%s</string>
+  <string name="ok">Aceptar</string>
+  <string name="snapdragon">Snapdragon</string>
+  <string name="other">Otra</string>
+  <string name="glibc">🍷glibc</string>
+  <string name="bionic">🍷bionic</string>
+  
+  <string-array name="core_options">
+    <item>1 núcleo</item>
+    <item>2 núcleos</item>
+    <item>3 núcleos</item>
+    <item>4 núcleos</item>
+    <item>5 núcleos</item>
+    <item>6 núcleos</item>
+    <item>7 núcleos</item>
+    <item>8 núcleos</item>
+  </string-array>
+
+  <string name="clean_wine_title">Selecciona Wine para eliminar</string>
+  <string name="clean_wine_warning">Advertencia ⚠️ Esto eliminará❌Wine y sus archivos permanentemente.⚠️Liberará espacio. ¿Continuar?</string>
+  <string name="delete_glibc">🗑️Eliminar Glibc❌</string>
+  <string name="delete_bionic">🗑️Eliminar Bionic❌</string>
+  <string name="cleanup_completed">Limpieza completada✅</string>
+  <string name="update_confirmation_title">Actualización/Instalación del sistema</string>
+  <string name="update_confirmation_message">El sistema se actualizará. Si XoDos no está instalado, se instalará. ¿Continuar?</string>
+  <string name="button_proceed">Continuar</string>
+  <string name="install_xodos_title">Instalando/Actualizando XoDos</string>
+  <string name="install_preparing">Preparando…</string>
+  <string name="install_progress_message">Instalando… %d%%</string>
+  <string name="install_complete">✅ ¡Instalación completada!</string>
+  <string name="install_error">Error de instalación</string>
+  <string name="install_failed">Error al instalar XoDos: %s</string>
+  <string name="launch_xodos_command">/data/data/com.termux/files/usr/bin/xodos\n</string>
+  <string name="cleanup_error">Error: %s</string>
+  <string name="install_copying">Copiando archivos…</string>
+  <string name="install_extracting">Actualizando sistema…</string>
+  <string name="install_finalizing">Finalizando…</string>
+  <string name="stop_desktop_title">Quitter et arrêter 🛑 Wine et le Bureau ?</string>
+  
+  
+  
+  <!-- French (France) / Français (France) -->
+<string name="toolbox_shortcuts">Raccourcis 🎮</string>
+  
+    <!-- XoDos Shortcuts -->
+    <string name="desktop_shortcuts">Raccourcis Bureau</string>
+    <string name="close">Fermer</string>
+    <string name="refresh">Actualiser</string>
+    <string name="no_shortcuts_found">Aucun raccourci trouvé</string>
+    <string name="launch">Ouvrir▶️</string>
+    <string name="launch_app_title">Ouvrir %1$s</string>
+    <string name="launch_confirmation_message">Ouvrir avec %1$s?\n\nVous pouvez changer le type de Wine dans les Paramètres XoDos.</string>
+    <string name="launching_app">Ouverture de %1$s</string>
+    <string name="launch_success">%1$s ouvert</string>
+    <string name="launch_failed">Échec de l\'ouverture de %1$s</string>
+    <string name="launch_error">Erreur d\'Ouverture</string>
+    <string name="launch_error_detailed">Échec de l\'ouverture de %1$s\n\nException : %2$s\n\nMessage : %3$s</string>
+    <string name="view_logs">Voir Logs</string>
+    <string name="check_logcat">Vérifiez logcat pour les logs détaillés</string>
+    <string name="delete_shortcut">Supprimer Raccourci</string>
+    <string name="delete_confirmation">Êtes-vous sûr de vouloir supprimer %1$s?</string>
+    <string name="deleted">Supprimé</string>
+    <string name="delete_failed">Échec de la suppression</string>
+    <string name="wine_type_glibc">Wine Glibc</string>
+    <string name="wine_type_bionic">Wine Bionic</string>
+    <string name="error_reading_file">Erreur lecture %1$s</string>
+    
+    <!-- X11 Monitor check -->
+    <string name="failed_to_open_exe">⁉️ Échec ouverture %1$s.exe\nessayez de l\'ouvrir dans le mode Bureau</string>
+
+    <!-- shortcuts settings -->
+    <string name="settings">Paramètres⚙️</string>
+    <string name="app_settings_title">Paramètres pour %s</string>
+    <string name="save">Sauvegarder💾</string>
+    <string name="settings_saved">Paramètres sauvegardés</string>
+    <string name="reset_settings">Réinitialiser Paramètres</string>
+    <string name="applying_settings">Application des paramètres...</string>
+    
+    <!-- XoDos Wizard Strings -->
+    <string name="xodos_wizard_title">Paramètres XoDos Wine</string>
+    <string name="phantom_killer_warning_title">Désactiver 🚫 Tueur de Processus Fantôme</string>
+    <string name="phantom_killer_warning_message">⚠️ Android 11+ peut tuer les processus en arrière-plan.\n\nSuivez le guide ci-dessous pour désactiver le Tueur de Processus Fantôme en utilisant l\'un des liens.</string>
+    <string name="github_button">GitHub</string>
+    <string name="telegram_button">Telegram</string>
+    <string name="youtube_button">YouTube🖥️</string>
+    <string name="browser_open_failed">Échec ouverture navigateur : %s</string>
+    <string name="restart_required_title">Redémarrage Requis</string>
+    <string name="restart_required_message">⚠️Changer de pilotes nécessite le serveur et redémarrer Wine. Continuer?</string>
+    <string name="ok_button">OK</string>
+    <string name="cancel_button">Annuler</string>
+    <string name="wine_processes_stopped">Processus Wine arrêtés</string>
+    <string name="error_saving_config">Erreur sauvegarde config : %s</string>
+    <string name="error_reading_wine_config">Erreur lecture config wine : %s</string>
+
+    <!-- File Manager Strings -->
+    <string name="file_manager_title">📂 Gestionnaire de Fichiers</string>
+    <string name="back">⬅ Retour</string>
+    <string name="forward">➡ Avant</string>
+    <string name="home">🏠 Accueil</string>
+    <string name="paste">📋 Coller</string>
+    <string name="help">❓ Aide</string>    
+    
+    <!-- File Operations -->
+    <string name="copied">Copié</string>
+    <string name="no_file_to_paste">Aucun fichier à coller</string>
+    <string name="source_file_no_longer_exists">Le fichier source n\'existe plus</string>
+    <string name="failed_to_copy_file">Échec de la copie du fichier</string>
+    <string name="paste_failed">Échec du collage</string>
+    
+    <string name="conversion_complete">Conversion réussie</string>
+    <string name="repair_xbox_iso">Réparer ISO Xbox</string>
+    <string name="convert_to_standard_iso">Convertir en ISO Standard</string>
+    <string name="converted_to_xbox_iso">Converti en ISO Xbox</string>
+    
+    <!-- Xbox xdvdfs Options -->
+    <string name="list_files_xdvdfs">Lister Fichiers (xdvdfs ls)</string>
+    <string name="tree_view_xdvdfs">Vue Arborescente (xdvdfs tree)</string>
+    <string name="md5_checksums_xdvdfs">Sommes MD5 (xdvdfs md5)</string>
+    <string name="image_info_xdvdfs">Info Image (xdvdfs info)</string>
+    <string name="extract_file_xdvdfs">Extraire Fichier (xdvdfs copy-out)</string>
+    <string name="unpack_image_xdvdfs">Déballer Image (xdvdfs unpack)</string>
+    <string name="compute_checksum_xdvdfs">Calculer Checksum (xdvdfs checksum)</string>
+    <string name="conversion_error">Erreur de conversion</string>
+    <string name="repaired_xbox_iso">ISO Xbox réparé</string>
+    <string name="repair_failed">Échec réparation</string>
+    <string name="repair_error">Erreur réparation</string>
+    <string name="converted_to_standard_iso">Converti en ISO Standard</string>
+    <string name="conversion_failed">Échec conversion</string>    
+    
+    <!-- File Types -->
+    <string name="folder">Dossier</string>
+    <string name="selected">Sélectionné</string>
+    
+    <!-- Error Messages -->
+    <string name="cannot_open_folder">Impossible d\'ouvrir le dossier</string>
+    <string name="cannot_read_folder">Impossible de lire le dossier</string>
+    <string name="access_denied">Accès refusé</string>
+    <string name="can_only_run_from_termux">Ne peut s\'exécuter que depuis l\'activité Termux</string>
+    
+    <!-- EXE Options -->
+    <string name="create_shortcut">📋 Créer Raccourci</string>
+    <string name="shortcut_created">Raccourci créé</string>
+    <string name="failed_to_create_shortcut">Échec création raccourci</string>
+    
+    <!-- Archive Options -->
+    <string name="list_contents">📋 Lister Contenu (7z)</string>
+    <string name="extract_to_new_folder">📦 Extraire vers Nouveau Dossier (7z)</string>
+    <string name="open_with_xbox">Ouvrir avec Xbox</string>
+    <string name="convert_to_xbox_iso">🔄 Convertir en ISO Xbox</string>
+    <string name="open_with_ps1">Ouvrir avec PS1</string>
+    <string name="restore_to_xodos">⚙️ Restaurer vers XoDos</string>
+    
+    <!-- Command Messages -->
+    <string name="running_with_x11">Exécution avec X11</string>
+    <string name="opening_with_xbox">Ouverture avec Xbox</string>
+    <string name="opening_with_ps1">Ouverture avec PS1</string>
+    <string name="listing_contents">Listage contenu de</string>
+    <string name="extracting_to">Extraction vers</string>
+    <string name="converting_to_xbox_iso">Conversion en ISO Xbox</string>
+    <string name="converting_to_xbox_iso_format">Conversion en format ISO Xbox</string>
+    <string name="restoring_system_archive">Restauration archive système</string>
+    
+    <!-- Help Dialog -->
+    <string name="supported_file_types">📋 Types de Fichiers Supportés</string>
+    <string name="help_message">Fichiers Supportés :\n\n• Fichiers ISO/XISO :\n  - Lister contenu avec 7z\n  - Extraire contenu vers nouveau dossier\n  - Ouvrir avec émulateur Xbox\n  - Convertir en format ISO Xbox\n\n• Fichiers CUE/BIN (PS1) :\n  - Lister contenu avec 7z\n  - Extraire contenu vers nouveau dossier\n  - Ouvrir avec émulateur PS1\n\n• Archives (.7z, .rar, .zip, .tar, .gz) :\n  - Lister contenu avec 7z\n  - Extraire contenu vers nouveau dossier\n\n• Fichiers EXE :\n  - Exécuter avec émulateur Windows Wine\n  - Créer raccourcis bureau\n\n• Fichiers TAR.XZ/TAR.GZ :\n  - Restaurer/installer archives système vers XoDos\n\n• Copier/Coller :\n  - Appui long sur tout fichier/dossier pour options\n  - Choisir Copier\n  - Utiliser bouton Coller pour coller dans dossier actuel</string>
+    
+    <string name="install">Installer</string>
+    <string name="install_with_downgrade">Installer avec Rétrogradation</string>
+
+
+    <string name="execute_in_terminal">Exécuter dans Terminal</string>
+
+ 
+    <string name="select_mode">Mode Sélection</string>
+ 
+ 
+    <string name="no_files_selected">Aucun fichier sélectionné</string>
+<string name="selected_files">Aucune action disponible pour ce type de fichier: %d !?.</string>
+<string name="toolbox_fm">Gestionnaire de fichiers</string>
+
+    <string name="pack_selected">Compacter fichiers sélectionnés</string>
+    <string name="clear_selection">Effacer Sélection</string>
+    <string name="deb_package">Paquet DEB : %s</string>
+    <string name="installation_method">Méthode d\'Installation</string>
+    <string name="script_file">Fichier Script : %s</string>
+    <string name="audio_file">Fichier Audio : %s</string>
+    <string name="playing_audio">Lecture audio : %s</string>
+    <string name="executing_script">Exécution script : %s</string>
+    <string name="installing_package">Installation paquet : %s</string>
+    <string name="changing_permissions">Modification permissions</string>
+    <string name="permissions_changed_count">Permissions modifiées pour %d éléments</string>
+    <string name="failed_change_permissions">Échec modification permissions</string>
+    <string name="packing_directory">Compression répertoire vers %s</string>
+    <string name="select_directory_pack">Veuillez sélectionner un répertoire à compresser</string>
+    <string name="file_types">Types de Fichiers</string>
+    <string name="deb_files">Fichiers DEB</string>
+    <string name="script_files">Fichiers Script</string>
+    <string name="audio_files">Fichiers Audio</string>
+    <string name="document_files">Fichiers Document</string>
+    <string name="spreadsheet_files">Fichiers Tableur</string>
+    <string name="presentation_files">Fichiers Présentation</string>
+    <string name="database_files">Fichiers Base de Données</string>
+    <string name="font_files">Fichiers Police</string>
+    <string name="web_files">Fichiers Web</string>
+    <string name="programming_files">Fichiers Programmation</string>
+    
+    <string name="install_in_proot">Installer dans PRoot 🐧</string>
+    <string name="install_normally">Installer Normalement Natif</string>
+    <string name="change_permissions">Changer/Corriger Permissions Exécution</string>
+    <string name="open_with_mpv">Ouvrir avec lecteur MPV</string>
+    <string name="no_proot_distro">Aucune distro PRoot trouvée. Veuillez d\'abord installer xodos Proot.</string>
+    <string name="installing_in_proot">Installation dans distro PRoot : %s</string>
+    <string name="select_mode_on">🎯 Mode Sélection ACTIVÉ : Appui long sur fichiers pour sélectionner</string>
+    <string name="select_mode_off">📁 Mode Sélection</string>
+    <string name="copy_selected">Copier Sélectionnés</string>
+    
+    <string name="list_files">Lister Fichiers</string>
+    <string name="tree_view">Vue Arborescente</string>
+    <string name="image_info">Info Image</string>
+    <string name="unpack_image">Déballer Image</string>
+    <string name="extract_to_folder">Extraire vers Dossier</string>
+    <string name="pack_with_xdvdfs">Compacter avec xdvdfs</string>
+    <string name="pack_folder">Compacter Dossier</string>
+    <string name="pack_iso">Compacter ISO</string>
+    <!-- Add these missing strings to your strings.xml -->
+<string name="copy">Copier</string>
+<string name="run_in_terminal">Exécuter dans Terminal</string>
+<string name="permissions_changed">Permissions modifiées pour exécutable</string>
+<string name="delete">Supprimer</string>
+    <!-- Wine Options -->
+  <string name="toolbox_wine">Supprimer le Préfixe</string>
+<string name="toolbox_clean_wine">Nettoyage</string>
+<string name="confirm_delete">Confirmer la Suppression</string>
+<string name="delete_wine_prefix_warning">Êtes-vous sûr de vouloir supprimer le préfixe Wine ? Cette action ne peut pas être annulée.</string>
+<string name="wine_prefix_deleted">Préfixe Wine supprimé avec succès ✅</string>
+<string name="error_no_wineprefix_in_conf">Impossible de trouver WINEPREFIX dans wine_path.conf ⚠️</string>
+</resources>
